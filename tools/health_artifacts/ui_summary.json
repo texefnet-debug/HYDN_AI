@@ -1,0 +1,14 @@
+{
+  "missingCritical": true,
+  "missingButtons": [
+    "#btn-train",
+    "#btn-optimize",
+    "#btn-referral",
+    "#btn-payout",
+    "#btn-design",
+    "#btn-simulate",
+    "#btn-gen-code",
+    "#btn-review-code"
+  ],
+  "consoleError": false
+}

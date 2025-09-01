@@ -1,0 +1,20 @@
+{
+  "target": "http://localhost:8080",
+  "ts": 1756725653828,
+  "runs": [
+    {
+      "url": "http://localhost:8080",
+      "status": "ok"
+    }
+  ],
+  "console": [
+    {
+      "type": "info",
+      "text": "[HYDN] Mode: production (production)"
+    },
+    {
+      "type": "info",
+      "text": "[HYDN] Production/preview: serving built assets from /assets"
+    }
+  ]
+}

@@ -1,0 +1,37 @@
+{
+  "generated": 1756716511376,
+  "recipes": [
+    {
+      "recipe": "knowledge.dna.autocomplete",
+      "runs": 1
+    },
+    {
+      "recipe": "knowledge.recipe.evolver",
+      "runs": 1
+    },
+    {
+      "recipe": "observe.intent.run",
+      "runs": 1
+    },
+    {
+      "recipe": "observe.trace.run",
+      "runs": 1
+    },
+    {
+      "recipe": "quality.contract.fuzz",
+      "runs": 1
+    },
+    {
+      "recipe": "quality.intent.lint",
+      "runs": 1
+    },
+    {
+      "recipe": "reliability.canary.assess",
+      "runs": 1
+    },
+    {
+      "recipe": "reliability.drift.scan",
+      "runs": 1
+    }
+  ]
+}

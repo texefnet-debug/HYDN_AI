@@ -1,0 +1,260 @@
+{
+  "generated": 1756725647312,
+  "scanned": 160,
+  "issues": [],
+  "samples": [
+    {
+      "file": "n:\\Downloads\\HYDN_AI\\src\\App.tsx",
+      "importMeta": [],
+      "processEnv": []
+    },
+    {
+      "file": "n:\\Downloads\\HYDN_AI\\src\\components\\AddPage.tsx",
+      "importMeta": [],
+      "processEnv": []
+    },
+    {
+      "file": "n:\\Downloads\\HYDN_AI\\src\\components\\AdvancedFeatures.tsx",
+      "importMeta": [],
+      "processEnv": []
+    },
+    {
+      "file": "n:\\Downloads\\HYDN_AI\\src\\components\\AgencyGenerator.tsx",
+      "importMeta": [],
+      "processEnv": []
+    },
+    {
+      "file": "n:\\Downloads\\HYDN_AI\\src\\components\\AgentCard.tsx",
+      "importMeta": [],
+      "processEnv": []
+    },
+    {
+      "file": "n:\\Downloads\\HYDN_AI\\src\\components\\AgentCreationDialog.tsx",
+      "importMeta": [],
+      "processEnv": []
+    },
+    {
+      "file": "n:\\Downloads\\HYDN_AI\\src\\components\\AgentDisplay.tsx",
+      "importMeta": [],
+      "processEnv": []
+    },
+    {
+      "file": "n:\\Downloads\\HYDN_AI\\src\\components\\AgentManager.tsx",
+      "importMeta": [],
+      "processEnv": []
+    },
+    {
+      "file": "n:\\Downloads\\HYDN_AI\\src\\components\\AgentStatus.tsx",
+      "importMeta": [],
+      "processEnv": []
+    },
+    {
+      "file": "n:\\Downloads\\HYDN_AI\\src\\components\\AIChat.tsx",
+      "importMeta": [],
+      "processEnv": []
+    },
+    {
+      "file": "n:\\Downloads\\HYDN_AI\\src\\components\\AIIntegrationPanel.tsx",
+      "importMeta": [],
+      "processEnv": []
+    },
+    {
+      "file": "n:\\Downloads\\HYDN_AI\\src\\components\\AILearningSystem.tsx",
+      "importMeta": [],
+      "processEnv": []
+    },
+    {
+      "file": "n:\\Downloads\\HYDN_AI\\src\\components\\AnimatedBackground.tsx",
+      "importMeta": [],
+      "processEnv": []
+    },
+    {
+      "file": "n:\\Downloads\\HYDN_AI\\src\\components\\APIEndpointConfig.tsx",
+      "importMeta": [],
+      "processEnv": []
+    },
+    {
+      "file": "n:\\Downloads\\HYDN_AI\\src\\components\\APIKeyManager.tsx",
+      "importMeta": [],
+      "processEnv": []
+    },
+    {
+      "file": "n:\\Downloads\\HYDN_AI\\src\\components\\APIStatusChecker.tsx",
+      "importMeta": [],
+      "processEnv": []
+    },
+    {
+      "file": "n:\\Downloads\\HYDN_AI\\src\\components\\AppLayout.tsx",
+      "importMeta": [],
+      "processEnv": []
+    },
+    {
+      "file": "n:\\Downloads\\HYDN_AI\\src\\components\\BrowserController.tsx",
+      "importMeta": [],
+      "processEnv": []
+    },
+    {
+      "file": "n:\\Downloads\\HYDN_AI\\src\\components\\ChatArea.tsx",
+      "importMeta": [],
+      "processEnv": []
+    },
+    {
+      "file": "n:\\Downloads\\HYDN_AI\\src\\components\\ChatInput.tsx",
+      "importMeta": [],
+      "processEnv": []
+    },
+    {
+      "file": "n:\\Downloads\\HYDN_AI\\src\\components\\ChatMessage.tsx",
+      "importMeta": [],
+      "processEnv": []
+    },
+    {
+      "file": "n:\\Downloads\\HYDN_AI\\src\\components\\ChatSidebar.tsx",
+      "importMeta": [],
+      "processEnv": []
+    },
+    {
+      "file": "n:\\Downloads\\HYDN_AI\\src\\components\\CodeEditor.tsx",
+      "importMeta": [],
+      "processEnv": []
+    },
+    {
+      "file": "n:\\Downloads\\HYDN_AI\\src\\components\\CodePlayground.tsx",
+      "importMeta": [],
+      "processEnv": []
+    },
+    {
+      "file": "n:\\Downloads\\HYDN_AI\\src\\components\\CommandCenter.tsx",
+      "importMeta": [],
+      "processEnv": []
+    },
+    {
+      "file": "n:\\Downloads\\HYDN_AI\\src\\components\\CommandPanel.tsx",
+      "importMeta": [],
+      "processEnv": []
+    },
+    {
+      "file": "n:\\Downloads\\HYDN_AI\\src\\components\\ControlPanelGrid.tsx",
+      "importMeta": [],
+      "processEnv": []
+    },
+    {
+      "file": "n:\\Downloads\\HYDN_AI\\src\\components\\DatabaseManager.tsx",
+      "importMeta": [],
+      "processEnv": []
+    },
+    {
+      "file": "n:\\Downloads\\HYDN_AI\\src\\components\\DependencyManager.tsx",
+      "importMeta": [],
+      "processEnv": []
+    },
+    {
+      "file": "n:\\Downloads\\HYDN_AI\\src\\components\\DeveloperControlPanel.tsx",
+      "importMeta": [],
+      "processEnv": []
+    },
+    {
+      "file": "n:\\Downloads\\HYDN_AI\\src\\components\\EndpointPowerGrid.tsx",
+      "importMeta": [],
+      "processEnv": []
+    },
+    {
+      "file": "n:\\Downloads\\HYDN_AI\\src\\components\\EnhancedFileEditor.tsx",
+      "importMeta": [],
+      "processEnv": []
+    },
+    {
+      "file": "n:\\Downloads\\HYDN_AI\\src\\components\\EnhancedPaymentSystem.tsx",
+      "importMeta": [],
+      "processEnv": []
+    },
+    {
+      "file": "n:\\Downloads\\HYDN_AI\\src\\components\\EnhancedToolsHub.tsx",
+      "importMeta": [],
+      "processEnv": []
+    },
+    {
+      "file": "n:\\Downloads\\HYDN_AI\\src\\components\\ErrorLogger.tsx",
+      "importMeta": [],
+      "processEnv": []
+    },
+    {
+      "file": "n:\\Downloads\\HYDN_AI\\src\\components\\FacebookGroupCreator.tsx",
+      "importMeta": [],
+      "processEnv": []
+    },
+    {
+      "file": "n:\\Downloads\\HYDN_AI\\src\\components\\FeatureButton.tsx",
+      "importMeta": [],
+      "processEnv": []
+    },
+    {
+      "file": "n:\\Downloads\\HYDN_AI\\src\\components\\FileEditor.tsx",
+      "importMeta": [],
+      "processEnv": []
+    },
+    {
+      "file": "n:\\Downloads\\HYDN_AI\\src\\components\\FloatingChatWidget.tsx",
+      "importMeta": [],
+      "processEnv": []
+    },
+    {
+      "file": "n:\\Downloads\\HYDN_AI\\src\\components\\FullHDAgentScreen.tsx",
+      "importMeta": [],
+      "processEnv": []
+    },
+    {
+      "file": "n:\\Downloads\\HYDN_AI\\src\\components\\GeneratedNotifications.tsx",
+      "importMeta": [
+        "DEV",
+        "DEV"
+      ],
+      "processEnv": []
+    },
+    {
+      "file": "n:\\Downloads\\HYDN_AI\\src\\components\\Generators.tsx",
+      "importMeta": [],
+      "processEnv": []
+    },
+    {
+      "file": "n:\\Downloads\\HYDN_AI\\src\\components\\HeroSection.tsx",
+      "importMeta": [],
+      "processEnv": []
+    },
+    {
+      "file": "n:\\Downloads\\HYDN_AI\\src\\components\\HomePage.tsx",
+      "importMeta": [],
+      "processEnv": []
+    },
+    {
+      "file": "n:\\Downloads\\HYDN_AI\\src\\components\\HumanAgentCreator.tsx",
+      "importMeta": [],
+      "processEnv": []
+    },
+    {
+      "file": "n:\\Downloads\\HYDN_AI\\src\\components\\ImprovedAIChat.tsx",
+      "importMeta": [],
+      "processEnv": []
+    },
+    {
+      "file": "n:\\Downloads\\HYDN_AI\\src\\components\\InvoiceGenerator.tsx",
+      "importMeta": [],
+      "processEnv": []
+    },
+    {
+      "file": "n:\\Downloads\\HYDN_AI\\src\\components\\LanguageSelector.tsx",
+      "importMeta": [],
+      "processEnv": []
+    },
+    {
+      "file": "n:\\Downloads\\HYDN_AI\\src\\components\\LiveLogs.tsx",
+      "importMeta": [],
+      "processEnv": []
+    },
+    {
+      "file": "n:\\Downloads\\HYDN_AI\\src\\components\\MessageAnalytics.tsx",
+      "importMeta": [],
+      "processEnv": []
+    }
+  ]
+}

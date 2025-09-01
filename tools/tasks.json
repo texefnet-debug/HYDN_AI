@@ -1,0 +1,11 @@
+[
+  {
+    "template": "sample_campaign.js",
+    "name": "requeue_test_manual",
+    "owner": "dev",
+    "id": 1756708652214,
+    "status": "pending",
+    "enqueuedAt": 1756708652214,
+    "retryCount": 0
+  }
+]

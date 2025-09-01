@@ -1,0 +1,47 @@
+{
+  "/": {
+    "route": "/",
+    "url": "http://127.0.0.1:8081/",
+    "status": null,
+    "title": null,
+    "errors": [
+      "Error: page.goto: net::ERR_CONNECTION_REFUSED at http://127.0.0.1:8081/\nCall log:\n\u001b[2m  - navigating to \"http://127.0.0.1:8081/\", waiting until \"domcontentloaded\"\u001b[22m\n"
+    ]
+  },
+  "/training-gym": {
+    "route": "/training-gym",
+    "url": "http://127.0.0.1:8081/training-gym",
+    "status": null,
+    "title": null,
+    "errors": [
+      "Error: page.goto: net::ERR_CONNECTION_REFUSED at http://127.0.0.1:8081/training-gym\nCall log:\n\u001b[2m  - navigating to \"http://127.0.0.1:8081/training-gym\", waiting until \"domcontentloaded\"\u001b[22m\n"
+    ]
+  },
+  "/generators": {
+    "route": "/generators",
+    "url": "http://127.0.0.1:8081/generators",
+    "status": null,
+    "title": null,
+    "errors": [
+      "Error: page.goto: net::ERR_CONNECTION_REFUSED at http://127.0.0.1:8081/generators\nCall log:\n\u001b[2m  - navigating to \"http://127.0.0.1:8081/generators\", waiting until \"domcontentloaded\"\u001b[22m\n"
+    ]
+  },
+  "/referrals": {
+    "route": "/referrals",
+    "url": "http://127.0.0.1:8081/referrals",
+    "status": null,
+    "title": null,
+    "errors": [
+      "Error: page.goto: net::ERR_CONNECTION_REFUSED at http://127.0.0.1:8081/referrals\nCall log:\n\u001b[2m  - navigating to \"http://127.0.0.1:8081/referrals\", waiting until \"domcontentloaded\"\u001b[22m\n"
+    ]
+  },
+  "/this-route-should-404": {
+    "route": "/this-route-should-404",
+    "url": "http://127.0.0.1:8081/this-route-should-404",
+    "status": null,
+    "title": null,
+    "errors": [
+      "Error: page.goto: net::ERR_CONNECTION_REFUSED at http://127.0.0.1:8081/this-route-should-404\nCall log:\n\u001b[2m  - navigating to \"http://127.0.0.1:8081/this-route-should-404\", waiting until \"domcontentloaded\"\u001b[22m\n"
+    ]
+  }
+}

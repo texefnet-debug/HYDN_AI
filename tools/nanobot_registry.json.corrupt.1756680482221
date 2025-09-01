@@ -1,0 +1,1990 @@
+[
+  {
+    "id": 1756680481888,
+    "name": "nanobot-restarted-restarted-restarted-restarted-restarted-restarted-scale-2-restarted-scale-2-restarted-scale-2-scale-1-scale-1",
+    "pid": 131376,
+    "createdAt": 1756680481896,
+    "config": {
+      "id": 1756680481888,
+      "name": "nanobot-restarted-restarted-restarted-restarted-restarted-restarted-scale-2-restarted-scale-2-restarted-scale-2-scale-1-scale-1",
+      "spawnChildren": 0,
+      "extraConfig": {}
+    },
+    "assignedPlan": {
+      "incident": "general",
+      "priority": "high",
+      "createdAt": 1756680481958,
+      "plan": [
+        {
+          "pillar": "troubleshooting",
+          "step": "collect logs",
+          "confidence": 0.9
+        },
+        {
+          "pillar": "troubleshooting",
+          "step": "isolate failing component",
+          "confidence": 0.9
+        },
+        {
+          "pillar": "troubleshooting",
+          "step": "reproduce locally",
+          "confidence": 0.9
+        },
+        {
+          "pillar": "troubleshooting",
+          "step": "apply minimal fix",
+          "confidence": 0.9
+        },
+        {
+          "pillar": "troubleshooting",
+          "step": "verify and iterate",
+          "confidence": 0.9
+        },
+        {
+          "pillar": "healing",
+          "step": "restart unhealthy process",
+          "confidence": 0.9
+        },
+        {
+          "pillar": "healing",
+          "step": "rollback recent changes",
+          "confidence": 0.9
+        },
+        {
+          "pillar": "healing",
+          "step": "flush caches",
+          "confidence": 0.9
+        },
+        {
+          "pillar": "healing",
+          "step": "reconcile state from source-of-truth",
+          "confidence": 0.9
+        },
+        {
+          "pillar": "optimization",
+          "step": "profile hotspots",
+          "confidence": 0.9
+        },
+        {
+          "pillar": "optimization",
+          "step": "reduce allocations",
+          "confidence": 0.9
+        },
+        {
+          "pillar": "optimization",
+          "step": "parallelize workloads",
+          "confidence": 0.9
+        },
+        {
+          "pillar": "optimization",
+          "step": "cache results",
+          "confidence": 0.9
+        },
+        {
+          "pillar": "optimization",
+          "step": "measure before/after",
+          "confidence": 0.9
+        },
+        {
+          "pillar": "scaling",
+          "step": "shard workload",
+          "confidence": 0.9
+        },
+        {
+          "pillar": "scaling",
+          "step": "queue backlog",
+          "confidence": 0.9
+        },
+        {
+          "pillar": "scaling",
+          "step": "apply rate-limits",
+          "confidence": 0.9
+        },
+        {
+          "pillar": "scaling",
+          "step": "autoscale workers",
+          "confidence": 0.9
+        },
+        {
+          "pillar": "scaling",
+          "step": "offload heavy tasks",
+          "confidence": 0.9
+        },
+        {
+          "pillar": "knowledge",
+          "step": "use runbooks",
+          "confidence": 0.9
+        },
+        {
+          "pillar": "knowledge",
+          "step": "apply known-good configs",
+          "confidence": 0.9
+        },
+        {
+          "pillar": "knowledge",
+          "step": "consult golden logs",
+          "confidence": 0.9
+        },
+        {
+          "pillar": "knowledge",
+          "step": "escalate with context",
+          "confidence": 0.9
+        }
+      ]
+    }
+  },
+  {
+    "id": 1756680481896,
+    "name": "nanobot-restarted-restarted-restarted-restarted-restarted-restarted-restarted-restarted-restarted-restarted-restarted-restarted-restarted-restarted-restarted-restarted-restarted-restarted-scale-2",
+    "pid": 67152,
+    "createdAt": 1756680481904,
+    "config": {
+      "id": 1756680481896,
+      "name": "nanobot-restarted-restarted-restarted-restarted-restarted-restarted-restarted-restarted-restarted-restarted-restarted-restarted-restarted-restarted-restarted-restarted-restarted-restarted-scale-2",
+      "spawnChildren": 0,
+      "extraConfig": {}
+    },
+    "assignedPlan": {
+      "incident": "general",
+      "priority": "high",
+      "createdAt": 1756680481961,
+      "plan": [
+        {
+          "pillar": "troubleshooting",
+          "step": "collect logs",
+          "confidence": 0.9
+        },
+        {
+          "pillar": "troubleshooting",
+          "step": "isolate failing component",
+          "confidence": 0.9
+        },
+        {
+          "pillar": "troubleshooting",
+          "step": "reproduce locally",
+          "confidence": 0.9
+        },
+        {
+          "pillar": "troubleshooting",
+          "step": "apply minimal fix",
+          "confidence": 0.9
+        },
+        {
+          "pillar": "troubleshooting",
+          "step": "verify and iterate",
+          "confidence": 0.9
+        },
+        {
+          "pillar": "healing",
+          "step": "restart unhealthy process",
+          "confidence": 0.9
+        },
+        {
+          "pillar": "healing",
+          "step": "rollback recent changes",
+          "confidence": 0.9
+        },
+        {
+          "pillar": "healing",
+          "step": "flush caches",
+          "confidence": 0.9
+        },
+        {
+          "pillar": "healing",
+          "step": "reconcile state from source-of-truth",
+          "confidence": 0.9
+        },
+        {
+          "pillar": "optimization",
+          "step": "profile hotspots",
+          "confidence": 0.9
+        },
+        {
+          "pillar": "optimization",
+          "step": "reduce allocations",
+          "confidence": 0.9
+        },
+        {
+          "pillar": "optimization",
+          "step": "parallelize workloads",
+          "confidence": 0.9
+        },
+        {
+          "pillar": "optimization",
+          "step": "cache results",
+          "confidence": 0.9
+        },
+        {
+          "pillar": "optimization",
+          "step": "measure before/after",
+          "confidence": 0.9
+        },
+        {
+          "pillar": "scaling",
+          "step": "shard workload",
+          "confidence": 0.9
+        },
+        {
+          "pillar": "scaling",
+          "step": "queue backlog",
+          "confidence": 0.9
+        },
+        {
+          "pillar": "scaling",
+          "step": "apply rate-limits",
+          "confidence": 0.9
+        },
+        {
+          "pillar": "scaling",
+          "step": "autoscale workers",
+          "confidence": 0.9
+        },
+        {
+          "pillar": "scaling",
+          "step": "offload heavy tasks",
+          "confidence": 0.9
+        },
+        {
+          "pillar": "knowledge",
+          "step": "use runbooks",
+          "confidence": 0.9
+        },
+        {
+          "pillar": "knowledge",
+          "step": "apply known-good configs",
+          "confidence": 0.9
+        },
+        {
+          "pillar": "knowledge",
+          "step": "consult golden logs",
+          "confidence": 0.9
+        },
+        {
+          "pillar": "knowledge",
+          "step": "escalate with context",
+          "confidence": 0.9
+        }
+      ]
+    }
+  },
+  {
+    "id": 1756680481897,
+    "name": "nanobot-restarted-restarted-restarted-restarted-restarted-restarted-scale-2-restarted-scale-2-restarted-scale-2-scale-1-scale-2",
+    "pid": 133424,
+    "createdAt": 1756680481905,
+    "config": {
+      "id": 1756680481897,
+      "name": "nanobot-restarted-restarted-restarted-restarted-restarted-restarted-scale-2-restarted-scale-2-restarted-scale-2-scale-1-scale-2",
+      "spawnChildren": 0,
+      "extraConfig": {}
+    },
+    "assignedPlan": {
+      "incident": "general",
+      "priority": "high",
+      "createdAt": 1756680481966,
+      "plan": [
+        {
+          "pillar": "troubleshooting",
+          "step": "collect logs",
+          "confidence": 0.9
+        },
+        {
+          "pillar": "troubleshooting",
+          "step": "isolate failing component",
+          "confidence": 0.9
+        },
+        {
+          "pillar": "troubleshooting",
+          "step": "reproduce locally",
+          "confidence": 0.9
+        },
+        {
+          "pillar": "troubleshooting",
+          "step": "apply minimal fix",
+          "confidence": 0.9
+        },
+        {
+          "pillar": "troubleshooting",
+          "step": "verify and iterate",
+          "confidence": 0.9
+        },
+        {
+          "pillar": "healing",
+          "step": "restart unhealthy process",
+          "confidence": 0.9
+        },
+        {
+          "pillar": "healing",
+          "step": "rollback recent changes",
+          "confidence": 0.9
+        },
+        {
+          "pillar": "healing",
+          "step": "flush caches",
+          "confidence": 0.9
+        },
+        {
+          "pillar": "healing",
+          "step": "reconcile state from source-of-truth",
+          "confidence": 0.9
+        },
+        {
+          "pillar": "optimization",
+          "step": "profile hotspots",
+          "confidence": 0.9
+        },
+        {
+          "pillar": "optimization",
+          "step": "reduce allocations",
+          "confidence": 0.9
+        },
+        {
+          "pillar": "optimization",
+          "step": "parallelize workloads",
+          "confidence": 0.9
+        },
+        {
+          "pillar": "optimization",
+          "step": "cache results",
+          "confidence": 0.9
+        },
+        {
+          "pillar": "optimization",
+          "step": "measure before/after",
+          "confidence": 0.9
+        },
+        {
+          "pillar": "scaling",
+          "step": "shard workload",
+          "confidence": 0.9
+        },
+        {
+          "pillar": "scaling",
+          "step": "queue backlog",
+          "confidence": 0.9
+        },
+        {
+          "pillar": "scaling",
+          "step": "apply rate-limits",
+          "confidence": 0.9
+        },
+        {
+          "pillar": "scaling",
+          "step": "autoscale workers",
+          "confidence": 0.9
+        },
+        {
+          "pillar": "scaling",
+          "step": "offload heavy tasks",
+          "confidence": 0.9
+        },
+        {
+          "pillar": "knowledge",
+          "step": "use runbooks",
+          "confidence": 0.9
+        },
+        {
+          "pillar": "knowledge",
+          "step": "apply known-good configs",
+          "confidence": 0.9
+        },
+        {
+          "pillar": "knowledge",
+          "step": "consult golden logs",
+          "confidence": 0.9
+        },
+        {
+          "pillar": "knowledge",
+          "step": "escalate with context",
+          "confidence": 0.9
+        }
+      ]
+    }
+  },
+  {
+    "id": 1756680481923,
+    "name": "nanobot-scale-2-restarted-restarted-restarted-scale-1-restarted-restarted-scale-1-scale-1-restarted-restarted-scale-1",
+    "pid": 51172,
+    "createdAt": 1756680481931,
+    "config": {
+      "id": 1756680481923,
+      "name": "nanobot-scale-2-restarted-restarted-restarted-scale-1-restarted-restarted-scale-1-scale-1-restarted-restarted-scale-1",
+      "spawnChildren": 0,
+      "extraConfig": {}
+    },
+    "assignedPlan": {
+      "incident": "general",
+      "priority": "high",
+      "createdAt": 1756680482002,
+      "plan": [
+        {
+          "pillar": "troubleshooting",
+          "step": "collect logs",
+          "confidence": 0.9
+        },
+        {
+          "pillar": "troubleshooting",
+          "step": "isolate failing component",
+          "confidence": 0.9
+        },
+        {
+          "pillar": "troubleshooting",
+          "step": "reproduce locally",
+          "confidence": 0.9
+        },
+        {
+          "pillar": "troubleshooting",
+          "step": "apply minimal fix",
+          "confidence": 0.9
+        },
+        {
+          "pillar": "troubleshooting",
+          "step": "verify and iterate",
+          "confidence": 0.9
+        },
+        {
+          "pillar": "healing",
+          "step": "restart unhealthy process",
+          "confidence": 0.9
+        },
+        {
+          "pillar": "healing",
+          "step": "rollback recent changes",
+          "confidence": 0.9
+        },
+        {
+          "pillar": "healing",
+          "step": "flush caches",
+          "confidence": 0.9
+        },
+        {
+          "pillar": "healing",
+          "step": "reconcile state from source-of-truth",
+          "confidence": 0.9
+        },
+        {
+          "pillar": "optimization",
+          "step": "profile hotspots",
+          "confidence": 0.9
+        },
+        {
+          "pillar": "optimization",
+          "step": "reduce allocations",
+          "confidence": 0.9
+        },
+        {
+          "pillar": "optimization",
+          "step": "parallelize workloads",
+          "confidence": 0.9
+        },
+        {
+          "pillar": "optimization",
+          "step": "cache results",
+          "confidence": 0.9
+        },
+        {
+          "pillar": "optimization",
+          "step": "measure before/after",
+          "confidence": 0.9
+        },
+        {
+          "pillar": "scaling",
+          "step": "shard workload",
+          "confidence": 0.9
+        },
+        {
+          "pillar": "scaling",
+          "step": "queue backlog",
+          "confidence": 0.9
+        },
+        {
+          "pillar": "scaling",
+          "step": "apply rate-limits",
+          "confidence": 0.9
+        },
+        {
+          "pillar": "scaling",
+          "step": "autoscale workers",
+          "confidence": 0.9
+        },
+        {
+          "pillar": "scaling",
+          "step": "offload heavy tasks",
+          "confidence": 0.9
+        },
+        {
+          "pillar": "knowledge",
+          "step": "use runbooks",
+          "confidence": 0.9
+        },
+        {
+          "pillar": "knowledge",
+          "step": "apply known-good configs",
+          "confidence": 0.9
+        },
+        {
+          "pillar": "knowledge",
+          "step": "consult golden logs",
+          "confidence": 0.9
+        },
+        {
+          "pillar": "knowledge",
+          "step": "escalate with context",
+          "confidence": 0.9
+        }
+      ]
+    }
+  },
+  {
+    "id": 1756680481922,
+    "name": "nanobot-scale-1-scale-2-scale-1-restarted-restarted-restarted-restarted-restarted-scale-1-restarted-restarted-restarted-restarted-restarted-restarted",
+    "pid": 72652,
+    "createdAt": 1756680481932,
+    "config": {
+      "id": 1756680481922,
+      "name": "nanobot-scale-1-scale-2-scale-1-restarted-restarted-restarted-restarted-restarted-scale-1-restarted-restarted-restarted-restarted-restarted-restarted",
+      "spawnChildren": 0,
+      "extraConfig": {}
+    }
+  },
+  {
+    "id": 1756680481932,
+    "name": "nanobot-scale-2-restarted-restarted-restarted-scale-1-restarted-restarted-scale-1-scale-1-restarted-restarted-scale-2",
+    "pid": 52928,
+    "createdAt": 1756680481945,
+    "config": {
+      "id": 1756680481932,
+      "name": "nanobot-scale-2-restarted-restarted-restarted-scale-1-restarted-restarted-scale-1-scale-1-restarted-restarted-scale-2",
+      "spawnChildren": 0,
+      "extraConfig": {}
+    }
+  },
+  {
+    "id": 1756680481939,
+    "name": "nanobot-restarted-restarted-restarted-restarted-scale-1-restarted-restarted-restarted-restarted-restarted-restarted-scale-2-restarted-scale-1-restarted-restarted-restarted",
+    "pid": 129704,
+    "createdAt": 1756680481952,
+    "config": {
+      "id": 1756680481939,
+      "name": "nanobot-restarted-restarted-restarted-restarted-scale-1-restarted-restarted-restarted-restarted-restarted-restarted-scale-2-restarted-scale-1-restarted-restarted-restarted",
+      "spawnChildren": 0,
+      "extraConfig": {}
+    },
+    "assignedPlan": {
+      "incident": "general",
+      "priority": "high",
+      "createdAt": 1756680482018,
+      "plan": [
+        {
+          "pillar": "troubleshooting",
+          "step": "collect logs",
+          "confidence": 0.9
+        },
+        {
+          "pillar": "troubleshooting",
+          "step": "isolate failing component",
+          "confidence": 0.9
+        },
+        {
+          "pillar": "troubleshooting",
+          "step": "reproduce locally",
+          "confidence": 0.9
+        },
+        {
+          "pillar": "troubleshooting",
+          "step": "apply minimal fix",
+          "confidence": 0.9
+        },
+        {
+          "pillar": "troubleshooting",
+          "step": "verify and iterate",
+          "confidence": 0.9
+        },
+        {
+          "pillar": "healing",
+          "step": "restart unhealthy process",
+          "confidence": 0.9
+        },
+        {
+          "pillar": "healing",
+          "step": "rollback recent changes",
+          "confidence": 0.9
+        },
+        {
+          "pillar": "healing",
+          "step": "flush caches",
+          "confidence": 0.9
+        },
+        {
+          "pillar": "healing",
+          "step": "reconcile state from source-of-truth",
+          "confidence": 0.9
+        },
+        {
+          "pillar": "optimization",
+          "step": "profile hotspots",
+          "confidence": 0.9
+        },
+        {
+          "pillar": "optimization",
+          "step": "reduce allocations",
+          "confidence": 0.9
+        },
+        {
+          "pillar": "optimization",
+          "step": "parallelize workloads",
+          "confidence": 0.9
+        },
+        {
+          "pillar": "optimization",
+          "step": "cache results",
+          "confidence": 0.9
+        },
+        {
+          "pillar": "optimization",
+          "step": "measure before/after",
+          "confidence": 0.9
+        },
+        {
+          "pillar": "scaling",
+          "step": "shard workload",
+          "confidence": 0.9
+        },
+        {
+          "pillar": "scaling",
+          "step": "queue backlog",
+          "confidence": 0.9
+        },
+        {
+          "pillar": "scaling",
+          "step": "apply rate-limits",
+          "confidence": 0.9
+        },
+        {
+          "pillar": "scaling",
+          "step": "autoscale workers",
+          "confidence": 0.9
+        },
+        {
+          "pillar": "scaling",
+          "step": "offload heavy tasks",
+          "confidence": 0.9
+        },
+        {
+          "pillar": "knowledge",
+          "step": "use runbooks",
+          "confidence": 0.9
+        },
+        {
+          "pillar": "knowledge",
+          "step": "apply known-good configs",
+          "confidence": 0.9
+        },
+        {
+          "pillar": "knowledge",
+          "step": "consult golden logs",
+          "confidence": 0.9
+        },
+        {
+          "pillar": "knowledge",
+          "step": "escalate with context",
+          "confidence": 0.9
+        }
+      ]
+    }
+  },
+  {
+    "id": 1756680481959,
+    "name": "nanobot-scale-1-scale-2-scale-2-restarted-restarted-restarted-restarted-scale-1-restarted-restarted-scale-2-restarted-scale-1",
+    "pid": 147752,
+    "createdAt": 1756680481970,
+    "config": {
+      "id": 1756680481959,
+      "name": "nanobot-scale-1-scale-2-scale-2-restarted-restarted-restarted-restarted-scale-1-restarted-restarted-scale-2-restarted-scale-1",
+      "spawnChildren": 0,
+      "extraConfig": {}
+    },
+    "assignedPlan": {
+      "incident": "general",
+      "priority": "high",
+      "createdAt": 1756680482049,
+      "plan": [
+        {
+          "pillar": "troubleshooting",
+          "step": "collect logs",
+          "confidence": 0.9
+        },
+        {
+          "pillar": "troubleshooting",
+          "step": "isolate failing component",
+          "confidence": 0.9
+        },
+        {
+          "pillar": "troubleshooting",
+          "step": "reproduce locally",
+          "confidence": 0.9
+        },
+        {
+          "pillar": "troubleshooting",
+          "step": "apply minimal fix",
+          "confidence": 0.9
+        },
+        {
+          "pillar": "troubleshooting",
+          "step": "verify and iterate",
+          "confidence": 0.9
+        },
+        {
+          "pillar": "healing",
+          "step": "restart unhealthy process",
+          "confidence": 0.9
+        },
+        {
+          "pillar": "healing",
+          "step": "rollback recent changes",
+          "confidence": 0.9
+        },
+        {
+          "pillar": "healing",
+          "step": "flush caches",
+          "confidence": 0.9
+        },
+        {
+          "pillar": "healing",
+          "step": "reconcile state from source-of-truth",
+          "confidence": 0.9
+        },
+        {
+          "pillar": "optimization",
+          "step": "profile hotspots",
+          "confidence": 0.9
+        },
+        {
+          "pillar": "optimization",
+          "step": "reduce allocations",
+          "confidence": 0.9
+        },
+        {
+          "pillar": "optimization",
+          "step": "parallelize workloads",
+          "confidence": 0.9
+        },
+        {
+          "pillar": "optimization",
+          "step": "cache results",
+          "confidence": 0.9
+        },
+        {
+          "pillar": "optimization",
+          "step": "measure before/after",
+          "confidence": 0.9
+        },
+        {
+          "pillar": "scaling",
+          "step": "shard workload",
+          "confidence": 0.9
+        },
+        {
+          "pillar": "scaling",
+          "step": "queue backlog",
+          "confidence": 0.9
+        },
+        {
+          "pillar": "scaling",
+          "step": "apply rate-limits",
+          "confidence": 0.9
+        },
+        {
+          "pillar": "scaling",
+          "step": "autoscale workers",
+          "confidence": 0.9
+        },
+        {
+          "pillar": "scaling",
+          "step": "offload heavy tasks",
+          "confidence": 0.9
+        },
+        {
+          "pillar": "knowledge",
+          "step": "use runbooks",
+          "confidence": 0.9
+        },
+        {
+          "pillar": "knowledge",
+          "step": "apply known-good configs",
+          "confidence": 0.9
+        },
+        {
+          "pillar": "knowledge",
+          "step": "consult golden logs",
+          "confidence": 0.9
+        },
+        {
+          "pillar": "knowledge",
+          "step": "escalate with context",
+          "confidence": 0.9
+        }
+      ]
+    }
+  },
+  {
+    "id": 1756680481971,
+    "name": "nanobot-scale-1-scale-2-scale-2-restarted-restarted-restarted-restarted-scale-1-restarted-restarted-scale-2-restarted-scale-2",
+    "pid": 92176,
+    "createdAt": 1756680481982,
+    "config": {
+      "id": 1756680481971,
+      "name": "nanobot-scale-1-scale-2-scale-2-restarted-restarted-restarted-restarted-scale-1-restarted-restarted-scale-2-restarted-scale-2",
+      "spawnChildren": 0,
+      "extraConfig": {}
+    },
+    "assignedPlan": {
+      "incident": "general",
+      "priority": "high",
+      "createdAt": 1756680482063,
+      "plan": [
+        {
+          "pillar": "troubleshooting",
+          "step": "collect logs",
+          "confidence": 0.9
+        },
+        {
+          "pillar": "troubleshooting",
+          "step": "isolate failing component",
+          "confidence": 0.9
+        },
+        {
+          "pillar": "troubleshooting",
+          "step": "reproduce locally",
+          "confidence": 0.9
+        },
+        {
+          "pillar": "troubleshooting",
+          "step": "apply minimal fix",
+          "confidence": 0.9
+        },
+        {
+          "pillar": "troubleshooting",
+          "step": "verify and iterate",
+          "confidence": 0.9
+        },
+        {
+          "pillar": "healing",
+          "step": "restart unhealthy process",
+          "confidence": 0.9
+        },
+        {
+          "pillar": "healing",
+          "step": "rollback recent changes",
+          "confidence": 0.9
+        },
+        {
+          "pillar": "healing",
+          "step": "flush caches",
+          "confidence": 0.9
+        },
+        {
+          "pillar": "healing",
+          "step": "reconcile state from source-of-truth",
+          "confidence": 0.9
+        },
+        {
+          "pillar": "optimization",
+          "step": "profile hotspots",
+          "confidence": 0.9
+        },
+        {
+          "pillar": "optimization",
+          "step": "reduce allocations",
+          "confidence": 0.9
+        },
+        {
+          "pillar": "optimization",
+          "step": "parallelize workloads",
+          "confidence": 0.9
+        },
+        {
+          "pillar": "optimization",
+          "step": "cache results",
+          "confidence": 0.9
+        },
+        {
+          "pillar": "optimization",
+          "step": "measure before/after",
+          "confidence": 0.9
+        },
+        {
+          "pillar": "scaling",
+          "step": "shard workload",
+          "confidence": 0.9
+        },
+        {
+          "pillar": "scaling",
+          "step": "queue backlog",
+          "confidence": 0.9
+        },
+        {
+          "pillar": "scaling",
+          "step": "apply rate-limits",
+          "confidence": 0.9
+        },
+        {
+          "pillar": "scaling",
+          "step": "autoscale workers",
+          "confidence": 0.9
+        },
+        {
+          "pillar": "scaling",
+          "step": "offload heavy tasks",
+          "confidence": 0.9
+        },
+        {
+          "pillar": "knowledge",
+          "step": "use runbooks",
+          "confidence": 0.9
+        },
+        {
+          "pillar": "knowledge",
+          "step": "apply known-good configs",
+          "confidence": 0.9
+        },
+        {
+          "pillar": "knowledge",
+          "step": "consult golden logs",
+          "confidence": 0.9
+        },
+        {
+          "pillar": "knowledge",
+          "step": "escalate with context",
+          "confidence": 0.9
+        }
+      ]
+    }
+  },
+  {
+    "id": 1756680481983,
+    "name": "nanobot-scale-1-scale-2-restarted-restarted-restarted-restarted-scale-2-scale-1-restarted-scale-2-scale-1",
+    "pid": 154340,
+    "createdAt": 1756680481994,
+    "config": {
+      "id": 1756680481983,
+      "name": "nanobot-scale-1-scale-2-restarted-restarted-restarted-restarted-scale-2-scale-1-restarted-scale-2-scale-1",
+      "spawnChildren": 0,
+      "extraConfig": {}
+    }
+  },
+  {
+    "id": 1756680481985,
+    "name": "nanobot-scale-1-scale-1-scale-1-restarted-restarted-restarted-scale-1-restarted-restarted-scale-2-restarted-restarted-restarted",
+    "pid": 83848,
+    "createdAt": 1756680481997,
+    "config": {
+      "id": 1756680481985,
+      "name": "nanobot-scale-1-scale-1-scale-1-restarted-restarted-restarted-scale-1-restarted-restarted-scale-2-restarted-restarted-restarted",
+      "spawnChildren": 0,
+      "extraConfig": {}
+    },
+    "assignedPlan": {
+      "incident": "general",
+      "priority": "high",
+      "createdAt": 1756680482064,
+      "plan": [
+        {
+          "pillar": "troubleshooting",
+          "step": "collect logs",
+          "confidence": 0.9
+        },
+        {
+          "pillar": "troubleshooting",
+          "step": "isolate failing component",
+          "confidence": 0.9
+        },
+        {
+          "pillar": "troubleshooting",
+          "step": "reproduce locally",
+          "confidence": 0.9
+        },
+        {
+          "pillar": "troubleshooting",
+          "step": "apply minimal fix",
+          "confidence": 0.9
+        },
+        {
+          "pillar": "troubleshooting",
+          "step": "verify and iterate",
+          "confidence": 0.9
+        },
+        {
+          "pillar": "healing",
+          "step": "restart unhealthy process",
+          "confidence": 0.9
+        },
+        {
+          "pillar": "healing",
+          "step": "rollback recent changes",
+          "confidence": 0.9
+        },
+        {
+          "pillar": "healing",
+          "step": "flush caches",
+          "confidence": 0.9
+        },
+        {
+          "pillar": "healing",
+          "step": "reconcile state from source-of-truth",
+          "confidence": 0.9
+        },
+        {
+          "pillar": "optimization",
+          "step": "profile hotspots",
+          "confidence": 0.9
+        },
+        {
+          "pillar": "optimization",
+          "step": "reduce allocations",
+          "confidence": 0.9
+        },
+        {
+          "pillar": "optimization",
+          "step": "parallelize workloads",
+          "confidence": 0.9
+        },
+        {
+          "pillar": "optimization",
+          "step": "cache results",
+          "confidence": 0.9
+        },
+        {
+          "pillar": "optimization",
+          "step": "measure before/after",
+          "confidence": 0.9
+        },
+        {
+          "pillar": "scaling",
+          "step": "shard workload",
+          "confidence": 0.9
+        },
+        {
+          "pillar": "scaling",
+          "step": "queue backlog",
+          "confidence": 0.9
+        },
+        {
+          "pillar": "scaling",
+          "step": "apply rate-limits",
+          "confidence": 0.9
+        },
+        {
+          "pillar": "scaling",
+          "step": "autoscale workers",
+          "confidence": 0.9
+        },
+        {
+          "pillar": "scaling",
+          "step": "offload heavy tasks",
+          "confidence": 0.9
+        },
+        {
+          "pillar": "knowledge",
+          "step": "use runbooks",
+          "confidence": 0.9
+        },
+        {
+          "pillar": "knowledge",
+          "step": "apply known-good configs",
+          "confidence": 0.9
+        },
+        {
+          "pillar": "knowledge",
+          "step": "consult golden logs",
+          "confidence": 0.9
+        },
+        {
+          "pillar": "knowledge",
+          "step": "escalate with context",
+          "confidence": 0.9
+        }
+      ]
+    }
+  },
+  {
+    "id": 1756680481995,
+    "name": "nanobot-scale-1-scale-2-restarted-restarted-restarted-restarted-scale-2-scale-1-restarted-scale-2-scale-2",
+    "pid": 157064,
+    "createdAt": 1756680482005,
+    "config": {
+      "id": 1756680481995,
+      "name": "nanobot-scale-1-scale-2-restarted-restarted-restarted-restarted-scale-2-scale-1-restarted-scale-2-scale-2",
+      "spawnChildren": 0,
+      "extraConfig": {}
+    }
+  },
+  {
+    "id": 1756680481998,
+    "name": "nanobot-scale-2-restarted-restarted-restarted-restarted-scale-2-restarted-scale-1-scale-2-scale-2-restarted-restarted-restarted",
+    "pid": 66008,
+    "createdAt": 1756680482009,
+    "config": {
+      "id": 1756680481998,
+      "name": "nanobot-scale-2-restarted-restarted-restarted-restarted-scale-2-restarted-scale-1-scale-2-scale-2-restarted-restarted-restarted",
+      "spawnChildren": 0,
+      "extraConfig": {}
+    },
+    "assignedPlan": {
+      "incident": "general",
+      "priority": "high",
+      "createdAt": 1756680482066,
+      "plan": [
+        {
+          "pillar": "troubleshooting",
+          "step": "collect logs",
+          "confidence": 0.9
+        },
+        {
+          "pillar": "troubleshooting",
+          "step": "isolate failing component",
+          "confidence": 0.9
+        },
+        {
+          "pillar": "troubleshooting",
+          "step": "reproduce locally",
+          "confidence": 0.9
+        },
+        {
+          "pillar": "troubleshooting",
+          "step": "apply minimal fix",
+          "confidence": 0.9
+        },
+        {
+          "pillar": "troubleshooting",
+          "step": "verify and iterate",
+          "confidence": 0.9
+        },
+        {
+          "pillar": "healing",
+          "step": "restart unhealthy process",
+          "confidence": 0.9
+        },
+        {
+          "pillar": "healing",
+          "step": "rollback recent changes",
+          "confidence": 0.9
+        },
+        {
+          "pillar": "healing",
+          "step": "flush caches",
+          "confidence": 0.9
+        },
+        {
+          "pillar": "healing",
+          "step": "reconcile state from source-of-truth",
+          "confidence": 0.9
+        },
+        {
+          "pillar": "optimization",
+          "step": "profile hotspots",
+          "confidence": 0.9
+        },
+        {
+          "pillar": "optimization",
+          "step": "reduce allocations",
+          "confidence": 0.9
+        },
+        {
+          "pillar": "optimization",
+          "step": "parallelize workloads",
+          "confidence": 0.9
+        },
+        {
+          "pillar": "optimization",
+          "step": "cache results",
+          "confidence": 0.9
+        },
+        {
+          "pillar": "optimization",
+          "step": "measure before/after",
+          "confidence": 0.9
+        },
+        {
+          "pillar": "scaling",
+          "step": "shard workload",
+          "confidence": 0.9
+        },
+        {
+          "pillar": "scaling",
+          "step": "queue backlog",
+          "confidence": 0.9
+        },
+        {
+          "pillar": "scaling",
+          "step": "apply rate-limits",
+          "confidence": 0.9
+        },
+        {
+          "pillar": "scaling",
+          "step": "autoscale workers",
+          "confidence": 0.9
+        },
+        {
+          "pillar": "scaling",
+          "step": "offload heavy tasks",
+          "confidence": 0.9
+        },
+        {
+          "pillar": "knowledge",
+          "step": "use runbooks",
+          "confidence": 0.9
+        },
+        {
+          "pillar": "knowledge",
+          "step": "apply known-good configs",
+          "confidence": 0.9
+        },
+        {
+          "pillar": "knowledge",
+          "step": "consult golden logs",
+          "confidence": 0.9
+        },
+        {
+          "pillar": "knowledge",
+          "step": "escalate with context",
+          "confidence": 0.9
+        }
+      ]
+    }
+  },
+  {
+    "id": 1756680482020,
+    "name": "nanobot-restarted-restarted-restarted-restarted-restarted-restarted-scale-1-restarted-scale-2-scale-1-restarted-restarted-scale-2-restarted-restarted-restarted",
+    "pid": 87064,
+    "createdAt": 1756680482031,
+    "config": {
+      "id": 1756680482020,
+      "name": "nanobot-restarted-restarted-restarted-restarted-restarted-restarted-scale-1-restarted-scale-2-scale-1-restarted-restarted-scale-2-restarted-restarted-restarted",
+      "spawnChildren": 0,
+      "extraConfig": {}
+    },
+    "assignedPlan": {
+      "incident": "general",
+      "priority": "high",
+      "createdAt": 1756680482096,
+      "plan": [
+        {
+          "pillar": "troubleshooting",
+          "step": "collect logs",
+          "confidence": 0.9
+        },
+        {
+          "pillar": "troubleshooting",
+          "step": "isolate failing component",
+          "confidence": 0.9
+        },
+        {
+          "pillar": "troubleshooting",
+          "step": "reproduce locally",
+          "confidence": 0.9
+        },
+        {
+          "pillar": "troubleshooting",
+          "step": "apply minimal fix",
+          "confidence": 0.9
+        },
+        {
+          "pillar": "troubleshooting",
+          "step": "verify and iterate",
+          "confidence": 0.9
+        },
+        {
+          "pillar": "healing",
+          "step": "restart unhealthy process",
+          "confidence": 0.9
+        },
+        {
+          "pillar": "healing",
+          "step": "rollback recent changes",
+          "confidence": 0.9
+        },
+        {
+          "pillar": "healing",
+          "step": "flush caches",
+          "confidence": 0.9
+        },
+        {
+          "pillar": "healing",
+          "step": "reconcile state from source-of-truth",
+          "confidence": 0.9
+        },
+        {
+          "pillar": "optimization",
+          "step": "profile hotspots",
+          "confidence": 0.9
+        },
+        {
+          "pillar": "optimization",
+          "step": "reduce allocations",
+          "confidence": 0.9
+        },
+        {
+          "pillar": "optimization",
+          "step": "parallelize workloads",
+          "confidence": 0.9
+        },
+        {
+          "pillar": "optimization",
+          "step": "cache results",
+          "confidence": 0.9
+        },
+        {
+          "pillar": "optimization",
+          "step": "measure before/after",
+          "confidence": 0.9
+        },
+        {
+          "pillar": "scaling",
+          "step": "shard workload",
+          "confidence": 0.9
+        },
+        {
+          "pillar": "scaling",
+          "step": "queue backlog",
+          "confidence": 0.9
+        },
+        {
+          "pillar": "scaling",
+          "step": "apply rate-limits",
+          "confidence": 0.9
+        },
+        {
+          "pillar": "scaling",
+          "step": "autoscale workers",
+          "confidence": 0.9
+        },
+        {
+          "pillar": "scaling",
+          "step": "offload heavy tasks",
+          "confidence": 0.9
+        },
+        {
+          "pillar": "knowledge",
+          "step": "use runbooks",
+          "confidence": 0.9
+        },
+        {
+          "pillar": "knowledge",
+          "step": "apply known-good configs",
+          "confidence": 0.9
+        },
+        {
+          "pillar": "knowledge",
+          "step": "consult golden logs",
+          "confidence": 0.9
+        },
+        {
+          "pillar": "knowledge",
+          "step": "escalate with context",
+          "confidence": 0.9
+        }
+      ]
+    }
+  },
+  {
+    "id": 1756680482044,
+    "name": "nanobot-restarted-restarted-restarted-restarted-restarted-restarted-scale-2-restarted-restarted-restarted-scale-2-restarted-restarted-scale-1-restarted-restarted-restarted",
+    "pid": 158636,
+    "createdAt": 1756680482057,
+    "config": {
+      "id": 1756680482044,
+      "name": "nanobot-restarted-restarted-restarted-restarted-restarted-restarted-scale-2-restarted-restarted-restarted-scale-2-restarted-restarted-scale-1-restarted-restarted-restarted",
+      "spawnChildren": 0,
+      "extraConfig": {}
+    },
+    "assignedPlan": {
+      "incident": "general",
+      "priority": "high",
+      "createdAt": 1756680482116,
+      "plan": [
+        {
+          "pillar": "troubleshooting",
+          "step": "collect logs",
+          "confidence": 0.9
+        },
+        {
+          "pillar": "troubleshooting",
+          "step": "isolate failing component",
+          "confidence": 0.9
+        },
+        {
+          "pillar": "troubleshooting",
+          "step": "reproduce locally",
+          "confidence": 0.9
+        },
+        {
+          "pillar": "troubleshooting",
+          "step": "apply minimal fix",
+          "confidence": 0.9
+        },
+        {
+          "pillar": "troubleshooting",
+          "step": "verify and iterate",
+          "confidence": 0.9
+        },
+        {
+          "pillar": "healing",
+          "step": "restart unhealthy process",
+          "confidence": 0.9
+        },
+        {
+          "pillar": "healing",
+          "step": "rollback recent changes",
+          "confidence": 0.9
+        },
+        {
+          "pillar": "healing",
+          "step": "flush caches",
+          "confidence": 0.9
+        },
+        {
+          "pillar": "healing",
+          "step": "reconcile state from source-of-truth",
+          "confidence": 0.9
+        },
+        {
+          "pillar": "optimization",
+          "step": "profile hotspots",
+          "confidence": 0.9
+        },
+        {
+          "pillar": "optimization",
+          "step": "reduce allocations",
+          "confidence": 0.9
+        },
+        {
+          "pillar": "optimization",
+          "step": "parallelize workloads",
+          "confidence": 0.9
+        },
+        {
+          "pillar": "optimization",
+          "step": "cache results",
+          "confidence": 0.9
+        },
+        {
+          "pillar": "optimization",
+          "step": "measure before/after",
+          "confidence": 0.9
+        },
+        {
+          "pillar": "scaling",
+          "step": "shard workload",
+          "confidence": 0.9
+        },
+        {
+          "pillar": "scaling",
+          "step": "queue backlog",
+          "confidence": 0.9
+        },
+        {
+          "pillar": "scaling",
+          "step": "apply rate-limits",
+          "confidence": 0.9
+        },
+        {
+          "pillar": "scaling",
+          "step": "autoscale workers",
+          "confidence": 0.9
+        },
+        {
+          "pillar": "scaling",
+          "step": "offload heavy tasks",
+          "confidence": 0.9
+        },
+        {
+          "pillar": "knowledge",
+          "step": "use runbooks",
+          "confidence": 0.9
+        },
+        {
+          "pillar": "knowledge",
+          "step": "apply known-good configs",
+          "confidence": 0.9
+        },
+        {
+          "pillar": "knowledge",
+          "step": "consult golden logs",
+          "confidence": 0.9
+        },
+        {
+          "pillar": "knowledge",
+          "step": "escalate with context",
+          "confidence": 0.9
+        }
+      ]
+    }
+  },
+  {
+    "id": 1756680482047,
+    "name": "nanobot-scale-2-restarted-restarted-restarted-restarted-scale-1-scale-2-scale-2-restarted-restarted-restarted-restarted-scale-1-restarted-restarted",
+    "pid": 101928,
+    "createdAt": 1756680482059,
+    "config": {
+      "id": 1756680482047,
+      "name": "nanobot-scale-2-restarted-restarted-restarted-restarted-scale-1-scale-2-scale-2-restarted-restarted-restarted-restarted-scale-1-restarted-restarted",
+      "spawnChildren": 0,
+      "extraConfig": {}
+    },
+    "assignedPlan": {
+      "incident": "general",
+      "priority": "high",
+      "createdAt": 1756680482110,
+      "plan": [
+        {
+          "pillar": "troubleshooting",
+          "step": "collect logs",
+          "confidence": 0.9
+        },
+        {
+          "pillar": "troubleshooting",
+          "step": "isolate failing component",
+          "confidence": 0.9
+        },
+        {
+          "pillar": "troubleshooting",
+          "step": "reproduce locally",
+          "confidence": 0.9
+        },
+        {
+          "pillar": "troubleshooting",
+          "step": "apply minimal fix",
+          "confidence": 0.9
+        },
+        {
+          "pillar": "troubleshooting",
+          "step": "verify and iterate",
+          "confidence": 0.9
+        },
+        {
+          "pillar": "healing",
+          "step": "restart unhealthy process",
+          "confidence": 0.9
+        },
+        {
+          "pillar": "healing",
+          "step": "rollback recent changes",
+          "confidence": 0.9
+        },
+        {
+          "pillar": "healing",
+          "step": "flush caches",
+          "confidence": 0.9
+        },
+        {
+          "pillar": "healing",
+          "step": "reconcile state from source-of-truth",
+          "confidence": 0.9
+        },
+        {
+          "pillar": "optimization",
+          "step": "profile hotspots",
+          "confidence": 0.9
+        },
+        {
+          "pillar": "optimization",
+          "step": "reduce allocations",
+          "confidence": 0.9
+        },
+        {
+          "pillar": "optimization",
+          "step": "parallelize workloads",
+          "confidence": 0.9
+        },
+        {
+          "pillar": "optimization",
+          "step": "cache results",
+          "confidence": 0.9
+        },
+        {
+          "pillar": "optimization",
+          "step": "measure before/after",
+          "confidence": 0.9
+        },
+        {
+          "pillar": "scaling",
+          "step": "shard workload",
+          "confidence": 0.9
+        },
+        {
+          "pillar": "scaling",
+          "step": "queue backlog",
+          "confidence": 0.9
+        },
+        {
+          "pillar": "scaling",
+          "step": "apply rate-limits",
+          "confidence": 0.9
+        },
+        {
+          "pillar": "scaling",
+          "step": "autoscale workers",
+          "confidence": 0.9
+        },
+        {
+          "pillar": "scaling",
+          "step": "offload heavy tasks",
+          "confidence": 0.9
+        },
+        {
+          "pillar": "knowledge",
+          "step": "use runbooks",
+          "confidence": 0.9
+        },
+        {
+          "pillar": "knowledge",
+          "step": "apply known-good configs",
+          "confidence": 0.9
+        },
+        {
+          "pillar": "knowledge",
+          "step": "consult golden logs",
+          "confidence": 0.9
+        },
+        {
+          "pillar": "knowledge",
+          "step": "escalate with context",
+          "confidence": 0.9
+        }
+      ]
+    }
+  },
+  {
+    "id": 1756680482076,
+    "name": "nanobot-restarted-restarted-restarted-restarted-restarted-scale-1-restarted-restarted-restarted-restarted-restarted-scale-1-restarted-restarted-scale-1-restarted-scale-1",
+    "pid": 144244,
+    "createdAt": 1756680482083,
+    "config": {
+      "id": 1756680482076,
+      "name": "nanobot-restarted-restarted-restarted-restarted-restarted-scale-1-restarted-restarted-restarted-restarted-restarted-scale-1-restarted-restarted-scale-1-restarted-scale-1",
+      "spawnChildren": 0,
+      "extraConfig": {}
+    }
+  },
+  {
+    "id": 1756680482084,
+    "name": "nanobot-restarted-restarted-restarted-restarted-restarted-scale-1-restarted-restarted-restarted-restarted-restarted-scale-1-restarted-restarted-scale-1-restarted-scale-2",
+    "pid": 157372,
+    "createdAt": 1756680482094,
+    "config": {
+      "id": 1756680482084,
+      "name": "nanobot-restarted-restarted-restarted-restarted-restarted-scale-1-restarted-restarted-restarted-restarted-restarted-scale-1-restarted-restarted-scale-1-restarted-scale-2",
+      "spawnChildren": 0,
+      "extraConfig": {}
+    },
+    "assignedPlan": {
+      "incident": "general",
+      "priority": "high",
+      "createdAt": 1756680482143,
+      "plan": [
+        {
+          "pillar": "troubleshooting",
+          "step": "collect logs",
+          "confidence": 0.9
+        },
+        {
+          "pillar": "troubleshooting",
+          "step": "isolate failing component",
+          "confidence": 0.9
+        },
+        {
+          "pillar": "troubleshooting",
+          "step": "reproduce locally",
+          "confidence": 0.9
+        },
+        {
+          "pillar": "troubleshooting",
+          "step": "apply minimal fix",
+          "confidence": 0.9
+        },
+        {
+          "pillar": "troubleshooting",
+          "step": "verify and iterate",
+          "confidence": 0.9
+        },
+        {
+          "pillar": "healing",
+          "step": "restart unhealthy process",
+          "confidence": 0.9
+        },
+        {
+          "pillar": "healing",
+          "step": "rollback recent changes",
+          "confidence": 0.9
+        },
+        {
+          "pillar": "healing",
+          "step": "flush caches",
+          "confidence": 0.9
+        },
+        {
+          "pillar": "healing",
+          "step": "reconcile state from source-of-truth",
+          "confidence": 0.9
+        },
+        {
+          "pillar": "optimization",
+          "step": "profile hotspots",
+          "confidence": 0.9
+        },
+        {
+          "pillar": "optimization",
+          "step": "reduce allocations",
+          "confidence": 0.9
+        },
+        {
+          "pillar": "optimization",
+          "step": "parallelize workloads",
+          "confidence": 0.9
+        },
+        {
+          "pillar": "optimization",
+          "step": "cache results",
+          "confidence": 0.9
+        },
+        {
+          "pillar": "optimization",
+          "step": "measure before/after",
+          "confidence": 0.9
+        },
+        {
+          "pillar": "scaling",
+          "step": "shard workload",
+          "confidence": 0.9
+        },
+        {
+          "pillar": "scaling",
+          "step": "queue backlog",
+          "confidence": 0.9
+        },
+        {
+          "pillar": "scaling",
+          "step": "apply rate-limits",
+          "confidence": 0.9
+        },
+        {
+          "pillar": "scaling",
+          "step": "autoscale workers",
+          "confidence": 0.9
+        },
+        {
+          "pillar": "scaling",
+          "step": "offload heavy tasks",
+          "confidence": 0.9
+        },
+        {
+          "pillar": "knowledge",
+          "step": "use runbooks",
+          "confidence": 0.9
+        },
+        {
+          "pillar": "knowledge",
+          "step": "apply known-good configs",
+          "confidence": 0.9
+        },
+        {
+          "pillar": "knowledge",
+          "step": "consult golden logs",
+          "confidence": 0.9
+        },
+        {
+          "pillar": "knowledge",
+          "step": "escalate with context",
+          "confidence": 0.9
+        }
+      ]
+    }
+  },
+  {
+    "id": 1756680482116,
+    "name": "nanobot-scale-1-scale-2-restarted-restarted-restarted-restarted-scale-2-restarted-restarted-restarted-restarted-scale-1-scale-1",
+    "pid": 121076,
+    "createdAt": 1756680482126,
+    "config": {
+      "id": 1756680482116,
+      "name": "nanobot-scale-1-scale-2-restarted-restarted-restarted-restarted-scale-2-restarted-restarted-restarted-restarted-scale-1-scale-1",
+      "spawnChildren": 0,
+      "extraConfig": {}
+    }
+  },
+  {
+    "id": 1756680482127,
+    "name": "nanobot-scale-1-scale-2-restarted-restarted-restarted-restarted-scale-2-restarted-restarted-restarted-restarted-scale-1-scale-2",
+    "pid": 87424,
+    "createdAt": 1756680482136,
+    "config": {
+      "id": 1756680482127,
+      "name": "nanobot-scale-1-scale-2-restarted-restarted-restarted-restarted-scale-2-restarted-restarted-restarted-restarted-scale-1-scale-2",
+      "spawnChildren": 0,
+      "extraConfig": {}
+    },
+    "assignedPlan": {
+      "incident": "general",
+      "priority": "high",
+      "createdAt": 1756680482185,
+      "plan": [
+        {
+          "pillar": "troubleshooting",
+          "step": "collect logs",
+          "confidence": 0.9
+        },
+        {
+          "pillar": "troubleshooting",
+          "step": "isolate failing component",
+          "confidence": 0.9
+        },
+        {
+          "pillar": "troubleshooting",
+          "step": "reproduce locally",
+          "confidence": 0.9
+        },
+        {
+          "pillar": "troubleshooting",
+          "step": "apply minimal fix",
+          "confidence": 0.9
+        },
+        {
+          "pillar": "troubleshooting",
+          "step": "verify and iterate",
+          "confidence": 0.9
+        },
+        {
+          "pillar": "healing",
+          "step": "restart unhealthy process",
+          "confidence": 0.9
+        },
+        {
+          "pillar": "healing",
+          "step": "rollback recent changes",
+          "confidence": 0.9
+        },
+        {
+          "pillar": "healing",
+          "step": "flush caches",
+          "confidence": 0.9
+        },
+        {
+          "pillar": "healing",
+          "step": "reconcile state from source-of-truth",
+          "confidence": 0.9
+        },
+        {
+          "pillar": "optimization",
+          "step": "profile hotspots",
+          "confidence": 0.9
+        },
+        {
+          "pillar": "optimization",
+          "step": "reduce allocations",
+          "confidence": 0.9
+        },
+        {
+          "pillar": "optimization",
+          "step": "parallelize workloads",
+          "confidence": 0.9
+        },
+        {
+          "pillar": "optimization",
+          "step": "cache results",
+          "confidence": 0.9
+        },
+        {
+          "pillar": "optimization",
+          "step": "measure before/after",
+          "confidence": 0.9
+        },
+        {
+          "pillar": "scaling",
+          "step": "shard workload",
+          "confidence": 0.9
+        },
+        {
+          "pillar": "scaling",
+          "step": "queue backlog",
+          "confidence": 0.9
+        },
+        {
+          "pillar": "scaling",
+          "step": "apply rate-limits",
+          "confidence": 0.9
+        },
+        {
+          "pillar": "scaling",
+          "step": "autoscale workers",
+          "confidence": 0.9
+        },
+        {
+          "pillar": "scaling",
+          "step": "offload heavy tasks",
+          "confidence": 0.9
+        },
+        {
+          "pillar": "knowledge",
+          "step": "use runbooks",
+          "confidence": 0.9
+        },
+        {
+          "pillar": "knowledge",
+          "step": "apply known-good configs",
+          "confidence": 0.9
+        },
+        {
+          "pillar": "knowledge",
+          "step": "consult golden logs",
+          "confidence": 0.9
+        },
+        {
+          "pillar": "knowledge",
+          "step": "escalate with context",
+          "confidence": 0.9
+        }
+      ]
+    }
+  },
+  {
+    "id": 1756680482149,
+    "name": "nanobot-restarted-restarted-restarted-restarted-restarted-restarted-scale-2-scale-1-restarted-scale-1-restarted-scale-1-scale-1",
+    "pid": 175924,
+    "createdAt": 1756680482155,
+    "config": {
+      "id": 1756680482149,
+      "name": "nanobot-restarted-restarted-restarted-restarted-restarted-restarted-scale-2-scale-1-restarted-scale-1-restarted-scale-1-scale-1",
+      "spawnChildren": 0,
+      "extraConfig": {}
+    }
+  },
+  {
+    "id": 1756680482157,
+    "name": "nanobot-restarted-restarted-restarted-restarted-restarted-restarted-scale-2-scale-1-restarted-scale-1-restarted-scale-1-scale-2",
+    "pid": 102928,
+    "createdAt": 1756680482165,
+    "config": {
+      "id": 1756680482157,
+      "name": "nanobot-restarted-restarted-restarted-restarted-restarted-restarted-scale-2-scale-1-restarted-scale-1-restarted-scale-1-scale-2",
+      "spawnChildren": 0,
+      "extraConfig": {}
+    }
+  },
+  {
+    "id": 1756680482183,
+    "name": "nanobot-restarted-restarted-restarted-scale-2-scale-1-restarted-restarted-restarted-scale-1-restarted-restarted-scale-2-scale-1-restarted-restarted",
+    "pid": 154616,
+    "createdAt": 1756680482193,
+    "config": {
+      "id": 1756680482183,
+      "name": "nanobot-restarted-restarted-restarted-scale-2-scale-1-restarted-restarted-restarted-scale-1-restarted-restarted-scale-2-scale-1-restarted-restarted",
+      "spawnChildren": 0,
+      "extraConfig": {}
+    }
+  }
+]hildren": 0,
+      "extraConfig": {}
+    }
+  }
+]

@@ -1,0 +1,59 @@
+{
+  "target": "http://localhost:8080",
+  "ts": 1756720339621,
+  "routes": [
+    "/",
+    "/training-gym",
+    "/generators",
+    "/referrals",
+    "/this-route-should-404"
+  ],
+  "runs": [
+    {
+      "url": "http://localhost:8080/",
+      "status": "ok"
+    },
+    {
+      "url": "http://localhost:8080/training-gym",
+      "status": "ok"
+    },
+    {
+      "url": "http://localhost:8080/generators",
+      "status": "ok"
+    },
+    {
+      "url": "http://localhost:8080/referrals",
+      "status": "ok"
+    },
+    {
+      "url": "http://localhost:8080/this-route-should-404",
+      "status": "ok"
+    }
+  ],
+  "console": [
+    {
+      "type": "info",
+      "text": "[HYDN] Mode: production (production)"
+    },
+    {
+      "type": "info",
+      "text": "[HYDN] Production/preview: serving built assets from /assets"
+    },
+    {
+      "type": "error",
+      "text": "Failed to load resource: the server responded with a status of 404 (Not Found)"
+    },
+    {
+      "type": "error",
+      "text": "Failed to load resource: the server responded with a status of 404 (Not Found)"
+    },
+    {
+      "type": "error",
+      "text": "Failed to load resource: the server responded with a status of 404 (Not Found)"
+    },
+    {
+      "type": "error",
+      "text": "Failed to load resource: the server responded with a status of 404 (Not Found)"
+    }
+  ]
+}

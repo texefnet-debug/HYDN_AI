@@ -1,0 +1,187 @@
+{
+  "generated": 1756722461086,
+  "actions": [
+    {
+      "name": "god_fix_1756719207280.json",
+      "summary": [
+        "generated",
+        "steps",
+        "next"
+      ]
+    },
+    {
+      "name": "quick_fix_1756716840623.json",
+      "summary": [
+        "generated",
+        "dry",
+        "patches"
+      ]
+    },
+    {
+      "name": "quick_fix_1756717030287.json",
+      "summary": [
+        "generated",
+        "dry",
+        "patches"
+      ]
+    },
+    {
+      "name": "quick_fix_1756718041115.json",
+      "summary": [
+        "generated",
+        "dry",
+        "patches"
+      ]
+    },
+    {
+      "name": "quick_fix_1756718058830.json",
+      "summary": [
+        "generated",
+        "dry",
+        "patches"
+      ]
+    },
+    {
+      "name": "quick_fix_1756718076448.json",
+      "summary": [
+        "generated",
+        "dry",
+        "patches"
+      ]
+    },
+    {
+      "name": "quick_fix_1756718726590.json",
+      "summary": [
+        "generated",
+        "dry",
+        "patches"
+      ]
+    },
+    {
+      "name": "quick_fix_1756718744546.json",
+      "summary": [
+        "generated",
+        "dry",
+        "patches"
+      ]
+    },
+    {
+      "name": "quick_fix_1756718762326.json",
+      "summary": [
+        "generated",
+        "dry",
+        "patches"
+      ]
+    },
+    {
+      "name": "quick_fix_1756719208810.json",
+      "summary": [
+        "generated",
+        "dry",
+        "patches"
+      ]
+    },
+    {
+      "name": "quick_fix_1756719569026.json",
+      "summary": [
+        "generated",
+        "dry",
+        "patches"
+      ]
+    },
+    {
+      "name": "quick_fix_1756720341709.json",
+      "summary": [
+        "generated",
+        "dry",
+        "patches"
+      ]
+    },
+    {
+      "name": "quick_fix_1756720816884.json",
+      "summary": [
+        "generated",
+        "dry",
+        "patches"
+      ]
+    },
+    {
+      "name": "quick_fix_1756721497731.json",
+      "summary": [
+        "generated",
+        "dry",
+        "patches"
+      ]
+    },
+    {
+      "name": "quick_fix_1756721708037.json",
+      "summary": [
+        "generated",
+        "dry",
+        "patches"
+      ]
+    }
+  ],
+  "quickFix": [],
+  "mlActions": [],
+  "proposals": [
+    "N:\\Downloads\\HYDN_AI\\tools\\god_patch_1756722433122.diff",
+    "N:\\Downloads\\HYDN_AI\\tools\\god_patch_1756722433124.diff"
+  ],
+  "backups": [
+    "N:\\Downloads\\HYDN_AI\\tools\\static_dist_server.cjs.bak.1756722433125",
+    "N:\\Downloads\\HYDN_AI\\tools\\static_dist_server.cjs.bak.1756722433126"
+  ],
+  "servers": [
+    {
+      "path": "N:\\Downloads\\HYDN_AI\\tools\\dev_servers\\generator_server.cjs",
+      "hasCors": false,
+      "hasSpa": false
+    },
+    {
+      "path": "N:\\Downloads\\HYDN_AI\\tools\\dev_servers\\ml_server.cjs",
+      "hasCors": false,
+      "hasSpa": false
+    },
+    {
+      "path": "N:\\Downloads\\HYDN_AI\\tools\\dev_servers\\static_dist_server.cjs",
+      "hasCors": false,
+      "hasSpa": false
+    },
+    {
+      "path": "N:\\Downloads\\HYDN_AI\\tools\\dev_servers\\webhook_server.cjs",
+      "hasCors": false,
+      "hasSpa": false
+    },
+    {
+      "path": "N:\\Downloads\\HYDN_AI\\tools\\generator_server.cjs",
+      "hasCors": true,
+      "hasSpa": false
+    },
+    {
+      "path": "N:\\Downloads\\HYDN_AI\\tools\\ml_server.cjs",
+      "hasCors": true,
+      "hasSpa": false
+    },
+    {
+      "path": "N:\\Downloads\\HYDN_AI\\tools\\nanobot_admin_server.cjs",
+      "hasCors": false,
+      "hasSpa": false
+    },
+    {
+      "path": "N:\\Downloads\\HYDN_AI\\tools\\server.cjs",
+      "hasCors": false,
+      "hasSpa": true
+    },
+    {
+      "path": "N:\\Downloads\\HYDN_AI\\tools\\simple_static_server.cjs",
+      "hasCors": false,
+      "hasSpa": false
+    },
+    {
+      "path": "N:\\Downloads\\HYDN_AI\\tools\\static_dist_server.cjs",
+      "hasCors": false,
+      "hasSpa": false
+    }
+  ]
+}

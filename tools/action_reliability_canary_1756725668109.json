@@ -1,0 +1,7 @@
+{
+  "action": "reliability.canary.assess",
+  "stdout": "[canary_heuristics] wrote n:\\Downloads\\HYDN_AI\\tools\\reliability_artifacts\\vendor_canary_1756725668103.json\n",
+  "stderr": "",
+  "status": 0,
+  "time": 1756725668109
+}

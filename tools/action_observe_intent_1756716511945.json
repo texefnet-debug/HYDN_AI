@@ -1,0 +1,7 @@
+{
+  "action": "observe.intent.run",
+  "stdout": "[intent_telemetry] wrote N:\\Downloads\\HYDN_AI\\tools\\observe_artifacts\\intent_map_1756716511938.json\n",
+  "stderr": "",
+  "status": 0,
+  "time": 1756716511945
+}

@@ -1,0 +1,17 @@
+{
+  "generated": 1756714748505,
+  "recipes": [
+    {
+      "recipe": "observe.intent.run",
+      "runs": 1
+    },
+    {
+      "recipe": "quality.contract.fuzz",
+      "runs": 1
+    },
+    {
+      "recipe": "quality.intent.lint",
+      "runs": 1
+    }
+  ]
+}

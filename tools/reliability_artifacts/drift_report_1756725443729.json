@@ -1,0 +1,21 @@
+{
+  "generated": 1756725443729,
+  "items": [
+    {
+      "file": "vite.config.ts",
+      "exists": false
+    },
+    {
+      "file": "tailwind.config.ts",
+      "exists": false
+    },
+    {
+      "file": "tsconfig.json",
+      "exists": false
+    },
+    {
+      "file": "tsconfig.app.json",
+      "exists": false
+    }
+  ]
+}

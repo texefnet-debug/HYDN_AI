@@ -1,0 +1,7 @@
+[
+  {
+    "name": "Referrals",
+    "path": "/referrals",
+    "file": "./pages/referrals.tsx"
+  }
+]

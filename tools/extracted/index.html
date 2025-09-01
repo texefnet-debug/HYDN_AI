@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>HYDN_AI Dashboard</title>
+  <link rel="icon" type="image/svg+xml" href="/placeholder.svg" />
+
+  <meta property="og:title" content="HYDN AI" />
+  <meta property="og:description" content="Engage in real-time private or group chats while seamlessly integrating with your AI agency's endpoints for dynamic interactions." />
+  <meta property="og:type" content="website" />
+  <meta property="og:image" content="/og.jpg" />
+
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:image" content="/og.jpg" />
+  <!-- Inline critical CSS: minimal styles for initial paint -->
+  <style>
+    html,body,#root{height:100%;}
+    body{margin:0;background:linear-gradient(180deg,#0b1020,#0c1026);color:#e6eef8;font-family:Inter,ui-sans-serif,system-ui,-apple-system,"Segoe UI",Roboto,"Helvetica Neue",Arial;}
+    .initial-spinner{position:fixed;left:50%;top:45%;transform:translate(-50%,-50%);width:48px;height:48px;border-radius:50%;box-shadow:0 0 0 4px rgba(255,255,255,0.06),inset 0 0 8px rgba(255,255,255,0.04);}
+  </style>
+  <script type="module" crossorigin src="/assets/index-DSqXvTDW.js"></script>
+  <link rel="modulepreload" crossorigin href="/assets/vendor_scheduler-CoSDG3-6.js">
+  <link rel="modulepreload" crossorigin href="/assets/vendor_misc-D1iri7jJ.js">
+  <link rel="modulepreload" crossorigin href="/assets/vendor_react-C49FrF6D.js">
+  <link rel="modulepreload" crossorigin href="/assets/vendor_store-CZPy8fyt.js">
+  <link rel="modulepreload" crossorigin href="/assets/vendor_floating-BiAM3kDA.js">
+  <link rel="modulepreload" crossorigin href="/assets/vendor_radix-9yaAjwZu.js">
+  <link rel="modulepreload" crossorigin href="/assets/vendor_ui_utils-B3ENEMpp.js">
+  <link rel="modulepreload" crossorigin href="/assets/vendor_lucide-DdhB8CEC.js">
+  <link rel="modulepreload" crossorigin href="/assets/chunk_endpoint_grid-BWULnPkR.js">
+  <link rel="modulepreload" crossorigin href="/assets/vendor_toast-DTv7_4-m.js">
+  <link rel="modulepreload" crossorigin href="/assets/vendor_tanstack-Db8a0Ku5.js">
+  <link rel="modulepreload" crossorigin href="/assets/vendor_router-Cbl6i-9A.js">
+  <link rel="stylesheet" crossorigin href="/assets/index-wxDZ_lfn.css">
+</head>
+<body>
+  <div id="root"></div>
+  <div aria-hidden class="initial-spinner" id="initial-spinner"></div>
+  <!-- App root will render the full UI. Buttons here were used for quick debugging; removed for cleaner markup. -->
+
+  <!-- Load main CSS asynchronously to avoid render-blocking -->
+  <script>
+    (function(){
+      var l = document.createElement('link');
+      l.rel = 'preload';
+      l.as = 'style';
+      l.href = '/assets/index-DBe8aeKo.css';
+      l.onload = function(){ this.rel = 'stylesheet'; document.getElementById('initial-spinner')?.remove(); };
+      document.head.appendChild(l);
+      setTimeout(function(){ if(l.rel!=='stylesheet') l.rel='stylesheet'; },3000);
+    })();
+  </script>
+</body>
+</html>

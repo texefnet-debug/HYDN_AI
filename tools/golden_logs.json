@@ -1,0 +1,1485 @@
+[
+  {
+    "id": 1756682484393,
+    "name": "bringtogether",
+    "createdAt": 1756682484428,
+    "type": "spawn",
+    "config": {
+      "id": 1756682484393,
+      "name": "bringtogether",
+      "spawnChildren": 0,
+      "extraConfig": {}
+    }
+  },
+  {
+    "id": 1756682484393,
+    "name": "bringtogether",
+    "type": "artifact",
+    "path": "tools/nanobot_artifact_1756682484393.json",
+    "time": 1756682484430
+  },
+  {
+    "id": 1756682506712,
+    "name": "bringtogether2",
+    "createdAt": 1756682506747,
+    "type": "spawn",
+    "config": {
+      "id": 1756682506712,
+      "name": "bringtogether2",
+      "spawnChildren": 0,
+      "extraConfig": {}
+    }
+  },
+  {
+    "id": 1756682506712,
+    "name": "bringtogether2",
+    "type": "artifact",
+    "path": "tools/nanobot_artifact_1756682506712.json",
+    "time": 1756682506748
+  },
+  {
+    "id": 1756682541906,
+    "name": "bringtogether3",
+    "createdAt": 1756682541939,
+    "type": "spawn",
+    "config": {
+      "id": 1756682541906,
+      "name": "bringtogether3",
+      "spawnChildren": 0,
+      "extraConfig": {}
+    }
+  },
+  {
+    "id": 1756682541906,
+    "name": "bringtogether3",
+    "type": "artifact",
+    "path": "tools/nanobot_artifact_1756682541906.json",
+    "time": 1756682541941
+  },
+  {
+    "id": 1756682541906,
+    "name": "bringtogether3",
+    "type": "plan-assigned",
+    "plan": {
+      "incident": "general",
+      "priority": "high",
+      "createdAt": 1756682541941,
+      "plan": [
+        {
+          "pillar": "troubleshooting",
+          "step": "collect logs",
+          "confidence": 0.9
+        },
+        {
+          "pillar": "troubleshooting",
+          "step": "isolate failing component",
+          "confidence": 0.9
+        },
+        {
+          "pillar": "troubleshooting",
+          "step": "reproduce locally",
+          "confidence": 0.9
+        },
+        {
+          "pillar": "troubleshooting",
+          "step": "apply minimal fix",
+          "confidence": 0.9
+        },
+        {
+          "pillar": "troubleshooting",
+          "step": "verify and iterate",
+          "confidence": 0.9
+        },
+        {
+          "pillar": "healing",
+          "step": "restart unhealthy process",
+          "confidence": 0.9
+        },
+        {
+          "pillar": "healing",
+          "step": "rollback recent changes",
+          "confidence": 0.9
+        },
+        {
+          "pillar": "healing",
+          "step": "flush caches",
+          "confidence": 0.9
+        },
+        {
+          "pillar": "healing",
+          "step": "reconcile state from source-of-truth",
+          "confidence": 0.9
+        },
+        {
+          "pillar": "optimization",
+          "step": "profile hotspots",
+          "confidence": 0.9
+        },
+        {
+          "pillar": "optimization",
+          "step": "reduce allocations",
+          "confidence": 0.9
+        },
+        {
+          "pillar": "optimization",
+          "step": "parallelize workloads",
+          "confidence": 0.9
+        },
+        {
+          "pillar": "optimization",
+          "step": "cache results",
+          "confidence": 0.9
+        },
+        {
+          "pillar": "optimization",
+          "step": "measure before/after",
+          "confidence": 0.9
+        },
+        {
+          "pillar": "scaling",
+          "step": "shard workload",
+          "confidence": 0.9
+        },
+        {
+          "pillar": "scaling",
+          "step": "queue backlog",
+          "confidence": 0.9
+        },
+        {
+          "pillar": "scaling",
+          "step": "apply rate-limits",
+          "confidence": 0.9
+        },
+        {
+          "pillar": "scaling",
+          "step": "autoscale workers",
+          "confidence": 0.9
+        },
+        {
+          "pillar": "scaling",
+          "step": "offload heavy tasks",
+          "confidence": 0.9
+        },
+        {
+          "pillar": "knowledge",
+          "step": "use runbooks",
+          "confidence": 0.9
+        },
+        {
+          "pillar": "knowledge",
+          "step": "apply known-good configs",
+          "confidence": 0.9
+        },
+        {
+          "pillar": "knowledge",
+          "step": "consult golden logs",
+          "confidence": 0.9
+        },
+        {
+          "pillar": "knowledge",
+          "step": "escalate with context",
+          "confidence": 0.9
+        }
+      ]
+    },
+    "time": 1756682541942
+  },
+  {
+    "id": 1756682541906,
+    "name": "bringtogether3",
+    "type": "step-attempt",
+    "step": {
+      "pillar": "troubleshooting",
+      "step": "collect logs",
+      "confidence": 0.9
+    },
+    "attempt": 1,
+    "success": false,
+    "time": 1756682541942
+  },
+  {
+    "id": 1756682541906,
+    "name": "bringtogether3",
+    "type": "step-attempt",
+    "step": {
+      "pillar": "troubleshooting",
+      "step": "isolate failing component",
+      "confidence": 0.9
+    },
+    "attempt": 1,
+    "success": false,
+    "time": 1756682541943
+  },
+  {
+    "id": 1756682541906,
+    "name": "bringtogether3",
+    "type": "step-attempt",
+    "step": {
+      "pillar": "troubleshooting",
+      "step": "reproduce locally",
+      "confidence": 0.9
+    },
+    "attempt": 1,
+    "success": false,
+    "time": 1756682541943
+  },
+  {
+    "id": 1756682541906,
+    "name": "bringtogether3",
+    "type": "step-attempt",
+    "step": {
+      "pillar": "troubleshooting",
+      "step": "apply minimal fix",
+      "confidence": 0.9
+    },
+    "attempt": 1,
+    "success": false,
+    "time": 1756682541944
+  },
+  {
+    "id": 1756682541906,
+    "name": "bringtogether3",
+    "type": "step-attempt",
+    "step": {
+      "pillar": "troubleshooting",
+      "step": "verify and iterate",
+      "confidence": 0.9
+    },
+    "attempt": 1,
+    "success": false,
+    "time": 1756682541944
+  },
+  {
+    "id": 1756682541906,
+    "name": "bringtogether3",
+    "type": "step-attempt",
+    "step": {
+      "pillar": "healing",
+      "step": "restart unhealthy process",
+      "confidence": 0.9
+    },
+    "attempt": 1,
+    "success": false,
+    "time": 1756682541944
+  },
+  {
+    "id": 1756682541906,
+    "name": "bringtogether3",
+    "type": "step-attempt",
+    "step": {
+      "pillar": "healing",
+      "step": "rollback recent changes",
+      "confidence": 0.9
+    },
+    "attempt": 1,
+    "success": false,
+    "time": 1756682541945
+  },
+  {
+    "id": 1756682541906,
+    "name": "bringtogether3",
+    "type": "step-attempt",
+    "step": {
+      "pillar": "healing",
+      "step": "flush caches",
+      "confidence": 0.9
+    },
+    "attempt": 1,
+    "success": true,
+    "time": 1756682541945
+  },
+  {
+    "id": 1756682541906,
+    "name": "bringtogether3",
+    "type": "step-complete",
+    "step": {
+      "pillar": "healing",
+      "step": "flush caches",
+      "confidence": 0.9
+    },
+    "time": 1756682541945
+  },
+  {
+    "id": 1756682541906,
+    "name": "bringtogether3",
+    "type": "step-attempt",
+    "step": {
+      "pillar": "healing",
+      "step": "reconcile state from source-of-truth",
+      "confidence": 0.9
+    },
+    "attempt": 1,
+    "success": true,
+    "time": 1756682541946
+  },
+  {
+    "id": 1756682541906,
+    "name": "bringtogether3",
+    "type": "step-complete",
+    "step": {
+      "pillar": "healing",
+      "step": "reconcile state from source-of-truth",
+      "confidence": 0.9
+    },
+    "time": 1756682541946
+  },
+  {
+    "id": 1756682541906,
+    "name": "bringtogether3",
+    "type": "step-attempt",
+    "step": {
+      "pillar": "optimization",
+      "step": "profile hotspots",
+      "confidence": 0.9
+    },
+    "attempt": 1,
+    "success": true,
+    "time": 1756682541946
+  },
+  {
+    "id": 1756682541906,
+    "name": "bringtogether3",
+    "type": "step-complete",
+    "step": {
+      "pillar": "optimization",
+      "step": "profile hotspots",
+      "confidence": 0.9
+    },
+    "time": 1756682541947
+  },
+  {
+    "id": 1756682541906,
+    "name": "bringtogether3",
+    "type": "step-attempt",
+    "step": {
+      "pillar": "optimization",
+      "step": "reduce allocations",
+      "confidence": 0.9
+    },
+    "attempt": 1,
+    "success": false,
+    "time": 1756682541947
+  },
+  {
+    "id": 1756682541906,
+    "name": "bringtogether3",
+    "type": "step-attempt",
+    "step": {
+      "pillar": "optimization",
+      "step": "parallelize workloads",
+      "confidence": 0.9
+    },
+    "attempt": 1,
+    "success": false,
+    "time": 1756682541947
+  },
+  {
+    "id": 1756682541906,
+    "name": "bringtogether3",
+    "type": "step-attempt",
+    "step": {
+      "pillar": "optimization",
+      "step": "cache results",
+      "confidence": 0.9
+    },
+    "attempt": 1,
+    "success": false,
+    "time": 1756682541948
+  },
+  {
+    "id": 1756682541906,
+    "name": "bringtogether3",
+    "type": "step-attempt",
+    "step": {
+      "pillar": "optimization",
+      "step": "measure before/after",
+      "confidence": 0.9
+    },
+    "attempt": 1,
+    "success": true,
+    "time": 1756682541948
+  },
+  {
+    "id": 1756682541906,
+    "name": "bringtogether3",
+    "type": "step-complete",
+    "step": {
+      "pillar": "optimization",
+      "step": "measure before/after",
+      "confidence": 0.9
+    },
+    "time": 1756682541948
+  },
+  {
+    "id": 1756682541906,
+    "name": "bringtogether3",
+    "type": "step-attempt",
+    "step": {
+      "pillar": "scaling",
+      "step": "shard workload",
+      "confidence": 0.9
+    },
+    "attempt": 1,
+    "success": true,
+    "time": 1756682541949
+  },
+  {
+    "id": 1756682541906,
+    "name": "bringtogether3",
+    "type": "step-complete",
+    "step": {
+      "pillar": "scaling",
+      "step": "shard workload",
+      "confidence": 0.9
+    },
+    "time": 1756682541949
+  },
+  {
+    "id": 1756682541906,
+    "name": "bringtogether3",
+    "type": "step-attempt",
+    "step": {
+      "pillar": "scaling",
+      "step": "queue backlog",
+      "confidence": 0.9
+    },
+    "attempt": 1,
+    "success": true,
+    "time": 1756682541950
+  },
+  {
+    "id": 1756682541906,
+    "name": "bringtogether3",
+    "type": "step-complete",
+    "step": {
+      "pillar": "scaling",
+      "step": "queue backlog",
+      "confidence": 0.9
+    },
+    "time": 1756682541950
+  },
+  {
+    "id": 1756682541906,
+    "name": "bringtogether3",
+    "type": "step-attempt",
+    "step": {
+      "pillar": "scaling",
+      "step": "apply rate-limits",
+      "confidence": 0.9
+    },
+    "attempt": 1,
+    "success": false,
+    "time": 1756682541950
+  },
+  {
+    "id": 1756682541906,
+    "name": "bringtogether3",
+    "type": "step-attempt",
+    "step": {
+      "pillar": "scaling",
+      "step": "autoscale workers",
+      "confidence": 0.9
+    },
+    "attempt": 1,
+    "success": false,
+    "time": 1756682541951
+  },
+  {
+    "id": 1756682541906,
+    "name": "bringtogether3",
+    "type": "step-attempt",
+    "step": {
+      "pillar": "scaling",
+      "step": "offload heavy tasks",
+      "confidence": 0.9
+    },
+    "attempt": 1,
+    "success": false,
+    "time": 1756682541951
+  },
+  {
+    "id": 1756682541906,
+    "name": "bringtogether3",
+    "type": "step-attempt",
+    "step": {
+      "pillar": "knowledge",
+      "step": "use runbooks",
+      "confidence": 0.9
+    },
+    "attempt": 1,
+    "success": false,
+    "time": 1756682541951
+  },
+  {
+    "id": 1756682541906,
+    "name": "bringtogether3",
+    "type": "step-attempt",
+    "step": {
+      "pillar": "knowledge",
+      "step": "apply known-good configs",
+      "confidence": 0.9
+    },
+    "attempt": 1,
+    "success": false,
+    "time": 1756682541952
+  },
+  {
+    "id": 1756682541906,
+    "name": "bringtogether3",
+    "type": "step-attempt",
+    "step": {
+      "pillar": "knowledge",
+      "step": "consult golden logs",
+      "confidence": 0.9
+    },
+    "attempt": 1,
+    "success": true,
+    "time": 1756682541952
+  },
+  {
+    "id": 1756682541906,
+    "name": "bringtogether3",
+    "type": "step-complete",
+    "step": {
+      "pillar": "knowledge",
+      "step": "consult golden logs",
+      "confidence": 0.9
+    },
+    "time": 1756682541952
+  },
+  {
+    "id": 1756682541906,
+    "name": "bringtogether3",
+    "type": "step-attempt",
+    "step": {
+      "pillar": "knowledge",
+      "step": "escalate with context",
+      "confidence": 0.9
+    },
+    "attempt": 1,
+    "success": true,
+    "time": 1756682541953
+  },
+  {
+    "id": 1756682541906,
+    "name": "bringtogether3",
+    "type": "step-complete",
+    "step": {
+      "pillar": "knowledge",
+      "step": "escalate with context",
+      "confidence": 0.9
+    },
+    "time": 1756682541953
+  },
+  {
+    "id": 1756682541906,
+    "name": "bringtogether3",
+    "type": "step-attempt",
+    "step": {
+      "pillar": "troubleshooting",
+      "step": "collect logs",
+      "confidence": 0.9
+    },
+    "attempt": 2,
+    "success": false,
+    "time": 1756682542445
+  },
+  {
+    "id": 1756682541906,
+    "name": "bringtogether3",
+    "type": "step-attempt",
+    "step": {
+      "pillar": "troubleshooting",
+      "step": "isolate failing component",
+      "confidence": 0.9
+    },
+    "attempt": 2,
+    "success": false,
+    "time": 1756682542446
+  },
+  {
+    "id": 1756682541906,
+    "name": "bringtogether3",
+    "type": "step-attempt",
+    "step": {
+      "pillar": "troubleshooting",
+      "step": "reproduce locally",
+      "confidence": 0.9
+    },
+    "attempt": 2,
+    "success": false,
+    "time": 1756682542447
+  },
+  {
+    "id": 1756682541906,
+    "name": "bringtogether3",
+    "type": "step-attempt",
+    "step": {
+      "pillar": "troubleshooting",
+      "step": "apply minimal fix",
+      "confidence": 0.9
+    },
+    "attempt": 2,
+    "success": false,
+    "time": 1756682542447
+  },
+  {
+    "id": 1756682541906,
+    "name": "bringtogether3",
+    "type": "step-attempt",
+    "step": {
+      "pillar": "troubleshooting",
+      "step": "verify and iterate",
+      "confidence": 0.9
+    },
+    "attempt": 2,
+    "success": true,
+    "time": 1756682542447
+  },
+  {
+    "id": 1756682541906,
+    "name": "bringtogether3",
+    "type": "step-complete",
+    "step": {
+      "pillar": "troubleshooting",
+      "step": "verify and iterate",
+      "confidence": 0.9
+    },
+    "time": 1756682542448
+  },
+  {
+    "id": 1756682541906,
+    "name": "bringtogether3",
+    "type": "step-attempt",
+    "step": {
+      "pillar": "healing",
+      "step": "restart unhealthy process",
+      "confidence": 0.9
+    },
+    "attempt": 2,
+    "success": false,
+    "time": 1756682542449
+  },
+  {
+    "id": 1756682541906,
+    "name": "bringtogether3",
+    "type": "step-attempt",
+    "step": {
+      "pillar": "healing",
+      "step": "rollback recent changes",
+      "confidence": 0.9
+    },
+    "attempt": 2,
+    "success": true,
+    "time": 1756682542449
+  },
+  {
+    "id": 1756682541906,
+    "name": "bringtogether3",
+    "type": "step-complete",
+    "step": {
+      "pillar": "healing",
+      "step": "rollback recent changes",
+      "confidence": 0.9
+    },
+    "time": 1756682542449
+  },
+  {
+    "id": 1756682541906,
+    "name": "bringtogether3",
+    "type": "step-attempt",
+    "step": {
+      "pillar": "optimization",
+      "step": "reduce allocations",
+      "confidence": 0.9
+    },
+    "attempt": 2,
+    "success": false,
+    "time": 1756682542450
+  },
+  {
+    "id": 1756682541906,
+    "name": "bringtogether3",
+    "type": "step-attempt",
+    "step": {
+      "pillar": "optimization",
+      "step": "parallelize workloads",
+      "confidence": 0.9
+    },
+    "attempt": 2,
+    "success": true,
+    "time": 1756682542450
+  },
+  {
+    "id": 1756682541906,
+    "name": "bringtogether3",
+    "type": "step-complete",
+    "step": {
+      "pillar": "optimization",
+      "step": "parallelize workloads",
+      "confidence": 0.9
+    },
+    "time": 1756682542451
+  },
+  {
+    "id": 1756682541906,
+    "name": "bringtogether3",
+    "type": "step-attempt",
+    "step": {
+      "pillar": "optimization",
+      "step": "cache results",
+      "confidence": 0.9
+    },
+    "attempt": 2,
+    "success": false,
+    "time": 1756682542451
+  },
+  {
+    "id": 1756682541906,
+    "name": "bringtogether3",
+    "type": "step-attempt",
+    "step": {
+      "pillar": "scaling",
+      "step": "apply rate-limits",
+      "confidence": 0.9
+    },
+    "attempt": 2,
+    "success": false,
+    "time": 1756682542451
+  },
+  {
+    "id": 1756682541906,
+    "name": "bringtogether3",
+    "type": "step-attempt",
+    "step": {
+      "pillar": "scaling",
+      "step": "autoscale workers",
+      "confidence": 0.9
+    },
+    "attempt": 2,
+    "success": false,
+    "time": 1756682542452
+  },
+  {
+    "id": 1756682541906,
+    "name": "bringtogether3",
+    "type": "step-attempt",
+    "step": {
+      "pillar": "scaling",
+      "step": "offload heavy tasks",
+      "confidence": 0.9
+    },
+    "attempt": 2,
+    "success": false,
+    "time": 1756682542452
+  },
+  {
+    "id": 1756682541906,
+    "name": "bringtogether3",
+    "type": "step-attempt",
+    "step": {
+      "pillar": "knowledge",
+      "step": "use runbooks",
+      "confidence": 0.9
+    },
+    "attempt": 2,
+    "success": false,
+    "time": 1756682542453
+  },
+  {
+    "id": 1756682541906,
+    "name": "bringtogether3",
+    "type": "step-attempt",
+    "step": {
+      "pillar": "knowledge",
+      "step": "apply known-good configs",
+      "confidence": 0.9
+    },
+    "attempt": 2,
+    "success": false,
+    "time": 1756682542453
+  },
+  {
+    "id": 1756682541906,
+    "name": "bringtogether3",
+    "type": "step-attempt",
+    "step": {
+      "pillar": "troubleshooting",
+      "step": "collect logs",
+      "confidence": 0.9
+    },
+    "attempt": 3,
+    "success": false,
+    "time": 1756682543448
+  },
+  {
+    "id": 1756682541906,
+    "name": "bringtogether3",
+    "type": "step-attempt",
+    "step": {
+      "pillar": "troubleshooting",
+      "step": "isolate failing component",
+      "confidence": 0.9
+    },
+    "attempt": 3,
+    "success": false,
+    "time": 1756682543449
+  },
+  {
+    "id": 1756682541906,
+    "name": "bringtogether3",
+    "type": "step-attempt",
+    "step": {
+      "pillar": "troubleshooting",
+      "step": "reproduce locally",
+      "confidence": 0.9
+    },
+    "attempt": 3,
+    "success": false,
+    "time": 1756682543449
+  },
+  {
+    "id": 1756682541906,
+    "name": "bringtogether3",
+    "type": "step-attempt",
+    "step": {
+      "pillar": "troubleshooting",
+      "step": "apply minimal fix",
+      "confidence": 0.9
+    },
+    "attempt": 3,
+    "success": false,
+    "time": 1756682543449
+  },
+  {
+    "id": 1756682541906,
+    "name": "bringtogether3",
+    "type": "step-attempt",
+    "step": {
+      "pillar": "healing",
+      "step": "restart unhealthy process",
+      "confidence": 0.9
+    },
+    "attempt": 3,
+    "success": false,
+    "time": 1756682543450
+  },
+  {
+    "id": 1756682541906,
+    "name": "bringtogether3",
+    "type": "step-attempt",
+    "step": {
+      "pillar": "optimization",
+      "step": "reduce allocations",
+      "confidence": 0.9
+    },
+    "attempt": 3,
+    "success": false,
+    "time": 1756682543450
+  },
+  {
+    "id": 1756682541906,
+    "name": "bringtogether3",
+    "type": "step-attempt",
+    "step": {
+      "pillar": "optimization",
+      "step": "cache results",
+      "confidence": 0.9
+    },
+    "attempt": 3,
+    "success": false,
+    "time": 1756682543451
+  },
+  {
+    "id": 1756682541906,
+    "name": "bringtogether3",
+    "type": "step-attempt",
+    "step": {
+      "pillar": "scaling",
+      "step": "apply rate-limits",
+      "confidence": 0.9
+    },
+    "attempt": 3,
+    "success": false,
+    "time": 1756682543464
+  },
+  {
+    "id": 1756682541906,
+    "name": "bringtogether3",
+    "type": "step-attempt",
+    "step": {
+      "pillar": "scaling",
+      "step": "autoscale workers",
+      "confidence": 0.9
+    },
+    "attempt": 3,
+    "success": false,
+    "time": 1756682543465
+  },
+  {
+    "id": 1756682541906,
+    "name": "bringtogether3",
+    "type": "step-attempt",
+    "step": {
+      "pillar": "scaling",
+      "step": "offload heavy tasks",
+      "confidence": 0.9
+    },
+    "attempt": 3,
+    "success": false,
+    "time": 1756682543465
+  },
+  {
+    "id": 1756682541906,
+    "name": "bringtogether3",
+    "type": "step-attempt",
+    "step": {
+      "pillar": "knowledge",
+      "step": "use runbooks",
+      "confidence": 0.9
+    },
+    "attempt": 3,
+    "success": true,
+    "time": 1756682543465
+  },
+  {
+    "id": 1756682541906,
+    "name": "bringtogether3",
+    "type": "step-complete",
+    "step": {
+      "pillar": "knowledge",
+      "step": "use runbooks",
+      "confidence": 0.9
+    },
+    "time": 1756682543466
+  },
+  {
+    "id": 1756682541906,
+    "name": "bringtogether3",
+    "type": "step-attempt",
+    "step": {
+      "pillar": "knowledge",
+      "step": "apply known-good configs",
+      "confidence": 0.9
+    },
+    "attempt": 3,
+    "success": false,
+    "time": 1756682543466
+  },
+  {
+    "id": 1756682541906,
+    "name": "bringtogether3",
+    "type": "step-attempt",
+    "step": {
+      "pillar": "troubleshooting",
+      "step": "collect logs",
+      "confidence": 0.9
+    },
+    "attempt": 4,
+    "success": false,
+    "time": 1756682544963
+  },
+  {
+    "id": 1756682541906,
+    "name": "bringtogether3",
+    "type": "step-attempt",
+    "step": {
+      "pillar": "troubleshooting",
+      "step": "isolate failing component",
+      "confidence": 0.9
+    },
+    "attempt": 4,
+    "success": true,
+    "time": 1756682544964
+  },
+  {
+    "id": 1756682541906,
+    "name": "bringtogether3",
+    "type": "step-complete",
+    "step": {
+      "pillar": "troubleshooting",
+      "step": "isolate failing component",
+      "confidence": 0.9
+    },
+    "time": 1756682544964
+  },
+  {
+    "id": 1756682541906,
+    "name": "bringtogether3",
+    "type": "step-attempt",
+    "step": {
+      "pillar": "troubleshooting",
+      "step": "reproduce locally",
+      "confidence": 0.9
+    },
+    "attempt": 4,
+    "success": false,
+    "time": 1756682544965
+  },
+  {
+    "id": 1756682541906,
+    "name": "bringtogether3",
+    "type": "step-attempt",
+    "step": {
+      "pillar": "troubleshooting",
+      "step": "apply minimal fix",
+      "confidence": 0.9
+    },
+    "attempt": 4,
+    "success": true,
+    "time": 1756682544965
+  },
+  {
+    "id": 1756682541906,
+    "name": "bringtogether3",
+    "type": "step-complete",
+    "step": {
+      "pillar": "troubleshooting",
+      "step": "apply minimal fix",
+      "confidence": 0.9
+    },
+    "time": 1756682544966
+  },
+  {
+    "id": 1756682541906,
+    "name": "bringtogether3",
+    "type": "step-attempt",
+    "step": {
+      "pillar": "healing",
+      "step": "restart unhealthy process",
+      "confidence": 0.9
+    },
+    "attempt": 4,
+    "success": true,
+    "time": 1756682544966
+  },
+  {
+    "id": 1756682541906,
+    "name": "bringtogether3",
+    "type": "step-complete",
+    "step": {
+      "pillar": "healing",
+      "step": "restart unhealthy process",
+      "confidence": 0.9
+    },
+    "time": 1756682544966
+  },
+  {
+    "id": 1756682541906,
+    "name": "bringtogether3",
+    "type": "step-attempt",
+    "step": {
+      "pillar": "optimization",
+      "step": "reduce allocations",
+      "confidence": 0.9
+    },
+    "attempt": 4,
+    "success": false,
+    "time": 1756682544967
+  },
+  {
+    "id": 1756682541906,
+    "name": "bringtogether3",
+    "type": "step-attempt",
+    "step": {
+      "pillar": "optimization",
+      "step": "cache results",
+      "confidence": 0.9
+    },
+    "attempt": 4,
+    "success": false,
+    "time": 1756682544967
+  },
+  {
+    "id": 1756682541906,
+    "name": "bringtogether3",
+    "type": "step-attempt",
+    "step": {
+      "pillar": "scaling",
+      "step": "apply rate-limits",
+      "confidence": 0.9
+    },
+    "attempt": 4,
+    "success": false,
+    "time": 1756682544979
+  },
+  {
+    "id": 1756682541906,
+    "name": "bringtogether3",
+    "type": "step-attempt",
+    "step": {
+      "pillar": "scaling",
+      "step": "autoscale workers",
+      "confidence": 0.9
+    },
+    "attempt": 4,
+    "success": true,
+    "time": 1756682544980
+  },
+  {
+    "id": 1756682541906,
+    "name": "bringtogether3",
+    "type": "step-complete",
+    "step": {
+      "pillar": "scaling",
+      "step": "autoscale workers",
+      "confidence": 0.9
+    },
+    "time": 1756682544980
+  },
+  {
+    "id": 1756682541906,
+    "name": "bringtogether3",
+    "type": "step-attempt",
+    "step": {
+      "pillar": "scaling",
+      "step": "offload heavy tasks",
+      "confidence": 0.9
+    },
+    "attempt": 4,
+    "success": true,
+    "time": 1756682544980
+  },
+  {
+    "id": 1756682541906,
+    "name": "bringtogether3",
+    "type": "step-complete",
+    "step": {
+      "pillar": "scaling",
+      "step": "offload heavy tasks",
+      "confidence": 0.9
+    },
+    "time": 1756682544981
+  },
+  {
+    "id": 1756682541906,
+    "name": "bringtogether3",
+    "type": "step-attempt",
+    "step": {
+      "pillar": "knowledge",
+      "step": "apply known-good configs",
+      "confidence": 0.9
+    },
+    "attempt": 4,
+    "success": false,
+    "time": 1756682544981
+  },
+  {
+    "id": 1756682541906,
+    "name": "bringtogether3",
+    "type": "step-attempt",
+    "step": {
+      "pillar": "troubleshooting",
+      "step": "collect logs",
+      "confidence": 0.9
+    },
+    "attempt": 5,
+    "success": false,
+    "time": 1756682546972
+  },
+  {
+    "id": 1756682541906,
+    "name": "bringtogether3",
+    "type": "step-attempt",
+    "step": {
+      "pillar": "troubleshooting",
+      "step": "reproduce locally",
+      "confidence": 0.9
+    },
+    "attempt": 5,
+    "success": true,
+    "time": 1756682546972
+  },
+  {
+    "id": 1756682541906,
+    "name": "bringtogether3",
+    "type": "step-complete",
+    "step": {
+      "pillar": "troubleshooting",
+      "step": "reproduce locally",
+      "confidence": 0.9
+    },
+    "time": 1756682546973
+  },
+  {
+    "id": 1756682541906,
+    "name": "bringtogether3",
+    "type": "step-attempt",
+    "step": {
+      "pillar": "optimization",
+      "step": "reduce allocations",
+      "confidence": 0.9
+    },
+    "attempt": 5,
+    "success": true,
+    "time": 1756682546973
+  },
+  {
+    "id": 1756682541906,
+    "name": "bringtogether3",
+    "type": "step-complete",
+    "step": {
+      "pillar": "optimization",
+      "step": "reduce allocations",
+      "confidence": 0.9
+    },
+    "time": 1756682546973
+  },
+  {
+    "id": 1756682541906,
+    "name": "bringtogether3",
+    "type": "step-attempt",
+    "step": {
+      "pillar": "optimization",
+      "step": "cache results",
+      "confidence": 0.9
+    },
+    "attempt": 5,
+    "success": false,
+    "time": 1756682546974
+  },
+  {
+    "id": 1756682541906,
+    "name": "bringtogether3",
+    "type": "step-attempt",
+    "step": {
+      "pillar": "scaling",
+      "step": "apply rate-limits",
+      "confidence": 0.9
+    },
+    "attempt": 5,
+    "success": false,
+    "time": 1756682546987
+  },
+  {
+    "id": 1756682541906,
+    "name": "bringtogether3",
+    "type": "step-attempt",
+    "step": {
+      "pillar": "knowledge",
+      "step": "apply known-good configs",
+      "confidence": 0.9
+    },
+    "attempt": 5,
+    "success": true,
+    "time": 1756682546988
+  },
+  {
+    "id": 1756682541906,
+    "name": "bringtogether3",
+    "type": "step-complete",
+    "step": {
+      "pillar": "knowledge",
+      "step": "apply known-good configs",
+      "confidence": 0.9
+    },
+    "time": 1756682546988
+  },
+  {
+    "id": 1756682541906,
+    "name": "bringtogether3",
+    "type": "step-attempt",
+    "step": {
+      "pillar": "troubleshooting",
+      "step": "collect logs",
+      "confidence": 0.9
+    },
+    "attempt": 6,
+    "success": false,
+    "time": 1756682549472
+  },
+  {
+    "id": 1756682541906,
+    "name": "bringtogether3",
+    "type": "step-attempt",
+    "step": {
+      "pillar": "optimization",
+      "step": "cache results",
+      "confidence": 0.9
+    },
+    "attempt": 6,
+    "success": true,
+    "time": 1756682549489
+  },
+  {
+    "id": 1756682541906,
+    "name": "bringtogether3",
+    "type": "step-complete",
+    "step": {
+      "pillar": "optimization",
+      "step": "cache results",
+      "confidence": 0.9
+    },
+    "time": 1756682549490
+  },
+  {
+    "id": 1756682541906,
+    "name": "bringtogether3",
+    "type": "step-attempt",
+    "step": {
+      "pillar": "scaling",
+      "step": "apply rate-limits",
+      "confidence": 0.9
+    },
+    "attempt": 6,
+    "success": true,
+    "time": 1756682549490
+  },
+  {
+    "id": 1756682541906,
+    "name": "bringtogether3",
+    "type": "step-complete",
+    "step": {
+      "pillar": "scaling",
+      "step": "apply rate-limits",
+      "confidence": 0.9
+    },
+    "time": 1756682549491
+  },
+  {
+    "id": 1756682541906,
+    "name": "bringtogether3",
+    "type": "step-attempt",
+    "step": {
+      "pillar": "troubleshooting",
+      "step": "collect logs",
+      "confidence": 0.9
+    },
+    "attempt": 7,
+    "success": false,
+    "time": 1756682552478
+  },
+  {
+    "id": 1756682541906,
+    "name": "bringtogether3",
+    "type": "step-attempt",
+    "step": {
+      "pillar": "troubleshooting",
+      "step": "collect logs",
+      "confidence": 0.9
+    },
+    "attempt": 8,
+    "success": true,
+    "time": 1756682555984
+  },
+  {
+    "id": 1756682541906,
+    "name": "bringtogether3",
+    "type": "step-complete",
+    "step": {
+      "pillar": "troubleshooting",
+      "step": "collect logs",
+      "confidence": 0.9
+    },
+    "time": 1756682555984
+  },
+  {
+    "id": 1756682541906,
+    "name": "bringtogether3",
+    "type": "plan-complete",
+    "time": 1756682556140
+  },
+  {
+    "ts": 1756722433123,
+    "type": "propose",
+    "file": "tools/ml_server.cjs",
+    "patch": "N:\\Downloads\\HYDN_AI\\tools\\god_patch_1756722433122.diff"
+  },
+  {
+    "ts": 1756722433124,
+    "type": "propose",
+    "file": "tools/ml_server.cjs",
+    "patch": "N:\\Downloads\\HYDN_AI\\tools\\god_patch_1756722433124.diff"
+  },
+  {
+    "ts": 1756722433126,
+    "type": "apply",
+    "file": "tools/static_dist_server.cjs",
+    "backup": "N:\\Downloads\\HYDN_AI\\tools\\static_dist_server.cjs.bak.1756722433125"
+  },
+  {
+    "ts": 1756722433127,
+    "type": "apply",
+    "file": "tools/static_dist_server.cjs",
+    "backup": "N:\\Downloads\\HYDN_AI\\tools\\static_dist_server.cjs.bak.1756722433126"
+  },
+  {
+    "ts": 1756727758171,
+    "type": "propose",
+    "file": "tools/ml_server.cjs",
+    "patch": "N:\\Downloads\\HYDN_AI\\tools\\god_patch_1756727758170__ml_server.cjs.diff"
+  },
+  {
+    "ts": 1756727758172,
+    "type": "propose",
+    "file": "tools/ml_server.cjs",
+    "patch": "N:\\Downloads\\HYDN_AI\\tools\\god_patch_1756727758172__ml_server.cjs.diff"
+  },
+  {
+    "ts": 1756728129866,
+    "type": "skill",
+    "name": "react_component",
+    "params": {},
+    "result": {
+      "created": "N:\\Downloads\\HYDN_AI\\src\\components\\sample-component.tsx",
+      "name": "SampleComponent"
+    }
+  },
+  {
+    "ts": 1756728161483,
+    "type": "skill",
+    "name": "react_component",
+    "params": {
+      "name": "HeroBanner"
+    },
+    "result": {
+      "created": "N:\\Downloads\\HYDN_AI\\src\\components\\hero-banner.tsx",
+      "name": "HeroBanner"
+    }
+  },
+  {
+    "ts": 1756728224509,
+    "type": "skill",
+    "name": "express_route",
+    "params": {
+      "file": "tools/dev_servers/ml_server.cjs",
+      "route": "/ready",
+      "handler": "res.json({ ok:true, ready:true })"
+    },
+    "result": {
+      "file": "tools/dev_servers/ml_server.cjs",
+      "route": "/ready",
+      "result": {
+        "changed": true,
+        "backup": "N:\\Downloads\\HYDN_AI\\tools\\dev_servers\\ml_server.cjs.bak.1756728224508"
+      }
+    }
+  },
+  {
+    "ts": 1756730176691,
+    "type": "skill",
+    "name": "express_route",
+    "params": {
+      "file": "tools/dev_servers/ml_server.cjs",
+      "route": "/ready",
+      "handler": "res.json({ ok:true, ready:true })"
+    },
+    "result": {
+      "file": "tools/dev_servers/ml_server.cjs",
+      "route": "/ready",
+      "result": {
+        "changed": false,
+        "note": "already-present"
+      }
+    }
+  },
+  {
+    "ts": 1756730176736,
+    "type": "skill",
+    "name": "playwright_test",
+    "params": {},
+    "result": {
+      "created": "N:\\Downloads\\HYDN_AI\\tools\\tests\\smoke.spec.ts"
+    }
+  }
+]

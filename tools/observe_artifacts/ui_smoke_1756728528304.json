@@ -1,0 +1,12 @@
+{
+  "target": "http://localhost:8080",
+  "ts": 1756728525931,
+  "runs": [
+    {
+      "url": "http://localhost:8080",
+      "status": "error",
+      "error": "page.goto: net::ERR_CONNECTION_REFUSED at http://localhost:8080/\nCall log:\n\u001b[2m  - navigating to \"http://localhost:8080/\", waiting until \"domcontentloaded\"\u001b[22m\n"
+    }
+  ],
+  "console": []
+}

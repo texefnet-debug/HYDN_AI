@@ -1,0 +1,26 @@
+[
+  {
+    "id": 1756679895814,
+    "name": "nanobot-scale-2-restarted-restarted-restarted-scale-1-restarted-restarted-restarted-scale-1",
+    "pid": 88548,
+    "createdAt": 1756679896034,
+    "config": {
+      "id": 1756679895814,
+      "name": "nanobot-scale-2-restarted-restarted-restarted-scale-1-restarted-restarted-restarted-scale-1",
+      "spawnChildren": 0,
+      "extraConfig": {}
+    }
+  }
+]  {
+    "id": 1756679895817,
+    "name": "nanobot-scale-1-scale-2-restarted-restarted-restarted-scale-1-restarted-restarted",
+    "pid": 88512,
+    "createdAt": 1756679896035,
+    "config": {
+      "id": 1756679895817,
+      "name": "nanobot-scale-1-scale-2-restarted-restarted-restarted-scale-1-restarted-restarted",
+      "spawnChildren": 0,
+      "extraConfig": {}
+    }
+  }
+]

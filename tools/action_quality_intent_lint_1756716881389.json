@@ -1,0 +1,7 @@
+{
+  "action": "quality.intent.lint",
+  "stdout": "[intent_lint] wrote N:\\Downloads\\HYDN_AI\\tools\\quality_artifacts\\intent_violations_1756716881373.json\n",
+  "stderr": "",
+  "status": 0,
+  "time": 1756716881389
+}

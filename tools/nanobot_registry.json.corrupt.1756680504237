@@ -1,0 +1,50 @@
+[
+  {
+    "id": 1756680497539,
+    "name": "nanobot-scale-2-restarted-restarted-restarted-scale-1-scale-1-scale-2-restarted-restarted-scale-2-restarted-scale-2",
+    "pid": 101824,
+    "createdAt": 1756680503175,
+    "config": {
+      "id": 1756680497539,
+      "name": "nanobot-scale-2-restarted-restarted-restarted-scale-1-scale-1-scale-2-restarted-restarted-scale-2-restarted-scale-2",
+      "spawnChildren": 0,
+      "extraConfig": {}
+    }
+  },
+  {
+    "id": 1756680502955,
+    "name": "nanobot-scale-2-restarted-restarted-restarted-restarted-scale-1-scale-2-scale-2-restarted-restarted-scale-1-restarted-restarted-restarted-restarted-restarted",
+    "pid": 67900,
+    "createdAt": 1756680503290,
+    "config": {
+      "id": 1756680502955,
+      "name": "nanobot-scale-2-restarted-restarted-restarted-restarted-scale-1-scale-2-scale-2-restarted-restarted-scale-1-restarted-restarted-restarted-restarted-restarted",
+      "spawnChildren": 0,
+      "extraConfig": {}
+    }
+  },
+  {
+    "id": 1756680503710,
+    "name": "nanobot-scale-1-scale-2-scale-2-restarted-restarted-restarted-scale-2-restarted-restarted-restarted-restarted-restarted-restarted-scale-2",
+    "pid": 120980,
+    "createdAt": 1756680503741,
+    "config": {
+      "id": 1756680503710,
+      "name": "nanobot-scale-1-scale-2-scale-2-restarted-restarted-restarted-scale-2-restarted-restarted-restarted-restarted-restarted-restarted-scale-2",
+      "spawnChildren": 0,
+      "extraConfig": {}
+    }
+  }
+]    "spawnChildren": 0,
+      "extraConfig": {}
+    }
+  }
+]raConfig": {}
+    }
+  }
+] }
+]hildren": 0,
+      "extraConfig": {}
+    }
+  }
+]

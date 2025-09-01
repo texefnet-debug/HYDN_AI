@@ -1,0 +1,61 @@
+{
+  "generated": "2025-09-01T11:53:18.349Z",
+  "results": {
+    "ml-health": {
+      "url": "http://127.0.0.1:9876/health",
+      "status": 200,
+      "ok": true,
+      "type": "application/json; charset=utf-8",
+      "body": {
+        "ok": true,
+        "service": "ml",
+        "status": "healthy",
+        "time": 1756727598344
+      }
+    },
+    "ml-metrics": {
+      "url": "http://127.0.0.1:9876/metrics",
+      "status": 200,
+      "ok": true,
+      "type": "application/json; charset=utf-8",
+      "body": {
+        "ok": true,
+        "trainCalls": 0,
+        "analyzeCalls": 0,
+        "requests": 213,
+        "startedAt": 1756720285076,
+        "uptimeMs": 7313270
+      }
+    },
+    "generator-root": {
+      "url": "http://127.0.0.1:9880/",
+      "status": 200,
+      "ok": true,
+      "type": "text/html; charset=utf-8",
+      "body": "\n    <html><head><title>Generator Server</title></head><body style=\"font-family:system-ui,Segoe UI,Roboto,Arial;padding:20px;background:#0b1220;color:#e6eef8;\">\n      <h1>Generator Server</h1>\n      <p>Listening on port 9880</p>\n      <ul>\n        <li><a href=\"/templates\">/templates</a> - JSON list of templates</li>\n        <li><a href=\"/generated\">/generated</a> - JSON list of generated artifacts</li>\n        <li>POST /generate - create files from template</li>\n      </ul>\n      <p>Templates dir: N:\\Downloads\\HYDN_AI\\tools\\generator_templates</p>\n      <p>Output dir: N:\\Downloads\\HYDN_AI\\tools\\generated</p>\n    </body></html>\n    "
+    },
+    "generator-templates": {
+      "url": "http://127.0.0.1:9880/templates",
+      "status": 200,
+      "ok": true,
+      "type": "application/json; charset=utf-8",
+      "body": {
+        "templates": [
+          "sample_campaign.js"
+        ]
+      }
+    },
+    "webhook-metrics": {
+      "url": "http://127.0.0.1:9980/metrics",
+      "status": 200,
+      "ok": true,
+      "type": "application/json; charset=utf-8",
+      "body": {
+        "ok": true,
+        "hits": 182,
+        "startedAt": 1756720315766,
+        "uptimeMs": 7282583
+      }
+    }
+  }
+}

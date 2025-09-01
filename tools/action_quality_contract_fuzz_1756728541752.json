@@ -1,0 +1,7 @@
+{
+  "action": "quality.contract.fuzz",
+  "stdout": "[contract_fuzzer] nothing to fuzz\n",
+  "stderr": "",
+  "status": 0,
+  "time": 1756728541752
+}

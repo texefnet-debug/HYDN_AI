@@ -1,0 +1,21 @@
+{
+  "generated": 1756726791627,
+  "checks": [
+    {
+      "url": "http://localhost:8080/_static_dist_health",
+      "ok": true,
+      "status": 200
+    },
+    {
+      "url": "http://127.0.0.1:9876/",
+      "ok": true,
+      "status": 200
+    },
+    {
+      "url": "http://127.0.0.1:9880/",
+      "ok": true,
+      "status": 200
+    }
+  ],
+  "assetCompareError": "Command failed: node \"N:\\Downloads\\HYDN_AI\\tools\\compare_vendor_served.cjs\"\nlocal file missing N:\\Downloads\\HYDN_AI\\dist\\assets\\vendor_misc-D1iri7jJ.js\n"
+}

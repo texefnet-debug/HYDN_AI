@@ -1,0 +1,16 @@
+{
+  "generated": 1756726250694,
+  "root": "n:\\Downloads\\HYDN_AI",
+  "steps": [
+    {
+      "git": "git version 2.50.1.windows.1"
+    },
+    {
+      "config": {
+        "name": "nanobot",
+        "email": "nanobot@example.local",
+        "status": "ok"
+      }
+    }
+  ]
+}

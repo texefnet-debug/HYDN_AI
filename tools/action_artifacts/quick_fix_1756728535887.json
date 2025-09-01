@@ -1,0 +1,17 @@
+{
+  "agent_id": "nanobot_quick_fix",
+  "action": "quick_fix",
+  "timestamp": "2025-09-01T12:08:55.887Z",
+  "files_changed": [
+    "N:\\Downloads\\HYDN_AI\\tools\\ml_server.cjs",
+    "N:\\Downloads\\HYDN_AI\\tools\\generator_server.cjs"
+  ],
+  "backups": [],
+  "diff_path": "N:\\Downloads\\HYDN_AI\\tools\\action_artifacts\\quick_fix_diff_1756728535887.json",
+  "summary": "Applied quick server SPA and CORS patches (forced)",
+  "result": {
+    "ok": true,
+    "tests": "",
+    "notes": ""
+  }
+}

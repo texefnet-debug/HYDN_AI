@@ -1,0 +1,12 @@
+[
+  {
+    "name": "__Host-GAPS",
+    "value": "1:emUEQbSmF87r9bgoze7Bo4O8tyfFVw:iRvtlT-HThYTt7vA",
+    "domain": "accounts.google.com",
+    "path": "/",
+    "expires": 1791113426.206483,
+    "httpOnly": true,
+    "secure": true,
+    "sameSite": "Lax"
+  }
+]

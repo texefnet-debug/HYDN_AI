@@ -1,0 +1,11 @@
+{
+  "target": "http://localhost:8080",
+  "ts": 1756726736088,
+  "runs": [
+    {
+      "url": "http://localhost:8080",
+      "status": "ok"
+    }
+  ],
+  "console": []
+}

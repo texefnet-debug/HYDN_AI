@@ -1,0 +1,103 @@
+{
+  "target": "http://localhost:8080",
+  "startedAt": 1756725678621,
+  "runs": [
+    {
+      "route": "/",
+      "url": "http://localhost:8080/",
+      "status": "ok",
+      "durationMs": 570,
+      "metrics": {
+        "now": 1756725679326,
+        "title": "HYDN_AI Dashboard",
+        "hasRoot": true
+      }
+    },
+    {
+      "route": "/training-gym",
+      "url": "http://localhost:8080/training-gym",
+      "status": "ok",
+      "durationMs": 3017,
+      "metrics": {
+        "now": 1756725682347,
+        "title": "Error",
+        "hasRoot": false
+      }
+    },
+    {
+      "route": "/generators",
+      "url": "http://localhost:8080/generators",
+      "status": "ok",
+      "durationMs": 3019,
+      "metrics": {
+        "now": 1756725685374,
+        "title": "Error",
+        "hasRoot": false
+      }
+    },
+    {
+      "route": "/referrals",
+      "url": "http://localhost:8080/referrals",
+      "status": "ok",
+      "durationMs": 3015,
+      "metrics": {
+        "now": 1756725688390,
+        "title": "Error",
+        "hasRoot": false
+      }
+    }
+  ],
+  "console": [
+    {
+      "type": "info",
+      "text": "[HYDN] Mode: production (production)"
+    },
+    {
+      "type": "info",
+      "text": "[HYDN] Production/preview: serving built assets from /assets"
+    },
+    {
+      "type": "error",
+      "text": "Failed to load resource: the server responded with a status of 404 (Not Found)"
+    },
+    {
+      "type": "error",
+      "text": "Failed to load resource: the server responded with a status of 404 (Not Found)"
+    },
+    {
+      "type": "error",
+      "text": "Failed to load resource: the server responded with a status of 404 (Not Found)"
+    }
+  ],
+  "requestFailures": [
+    {
+      "url": "http://127.0.0.1:9980/results",
+      "error": "net::ERR_ABORTED"
+    },
+    {
+      "url": "http://127.0.0.1:9876/",
+      "error": "net::ERR_ABORTED"
+    },
+    {
+      "url": "http://127.0.0.1:9980/results",
+      "error": "net::ERR_ABORTED"
+    },
+    {
+      "url": "http://127.0.0.1:9876/",
+      "error": "net::ERR_ABORTED"
+    },
+    {
+      "url": "http://127.0.0.1:9880/generated",
+      "error": "net::ERR_ABORTED"
+    },
+    {
+      "url": "http://127.0.0.1:9880/generated",
+      "error": "net::ERR_ABORTED"
+    },
+    {
+      "url": "https://fonts.gstatic.com/s/inter/v19/UcC73FwrK3iLTeHuS_nVMrMxCp50SjIa1ZL7.woff2",
+      "error": "net::ERR_ABORTED"
+    }
+  ],
+  "finishedAt": 1756725688434
+}

@@ -1,0 +1,29 @@
+{
+  "generated": 1756716511266,
+  "items": [
+    {
+      "file": "vite.config.ts",
+      "exists": true,
+      "sha1": "6ce87fa1340eefd66cd53da9bb6c474acbdcdd25",
+      "length": 5936
+    },
+    {
+      "file": "tailwind.config.ts",
+      "exists": true,
+      "sha1": "2264873654a00f70bc0ab7b86602b941b935e0c1",
+      "length": 3297
+    },
+    {
+      "file": "tsconfig.json",
+      "exists": true,
+      "sha1": "5581c16ea012e190344f9b309b0d33100cb863bd",
+      "length": 373
+    },
+    {
+      "file": "tsconfig.app.json",
+      "exists": true,
+      "sha1": "8ab20e7d93eca0a23ae3f82cc9d4686e1704f8b4",
+      "length": 703
+    }
+  ]
+}

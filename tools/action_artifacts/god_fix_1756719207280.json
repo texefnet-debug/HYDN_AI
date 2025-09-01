@@ -1,0 +1,57 @@
+{
+  "generated": 1756719204633,
+  "steps": [
+    {
+      "ensureServers": [
+        {
+          "created": false,
+          "path": "N:\\Downloads\\HYDN_AI\\tools\\dev_servers\\static_dist_server.cjs"
+        },
+        {
+          "created": false,
+          "path": "N:\\Downloads\\HYDN_AI\\tools\\dev_servers\\ml_server.cjs"
+        },
+        {
+          "created": false,
+          "path": "N:\\Downloads\\HYDN_AI\\tools\\dev_servers\\generator_server.cjs"
+        },
+        {
+          "created": false,
+          "path": "N:\\Downloads\\HYDN_AI\\tools\\dev_servers\\webhook_server.cjs"
+        }
+      ]
+    },
+    {
+      "maintenance": {
+        "ok": true,
+        "script": "maintenance/fix_shebangs.cjs"
+      }
+    }
+  ],
+  "next": [
+    {
+      "name": "static",
+      "cmd": "node tools/dev_servers/static_dist_server.cjs",
+      "port": 8080
+    },
+    {
+      "name": "ml",
+      "cmd": "node tools/dev_servers/ml_server.cjs",
+      "port": 9876
+    },
+    {
+      "name": "generator",
+      "cmd": "node tools/dev_servers/generator_server.cjs",
+      "port": 9880
+    },
+    {
+      "name": "webhook",
+      "cmd": "node tools/dev_servers/webhook_server.cjs",
+      "port": 9980
+    },
+    {
+      "name": "unify",
+      "cmd": "node tools/report_unifier.cjs"
+    }
+  ]
+}

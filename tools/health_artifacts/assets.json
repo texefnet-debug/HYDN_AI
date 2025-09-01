@@ -1,0 +1,59 @@
+{
+  "generated": "2025-09-01T11:14:15.444Z",
+  "warnings": [],
+  "errors": [],
+  "assets": [
+    {
+      "file": "vendor_scheduler-CoSDG3-6.js",
+      "exists": true
+    },
+    {
+      "file": "vendor_misc-D1iri7jJ.js",
+      "exists": true
+    },
+    {
+      "file": "vendor_react-C49FrF6D.js",
+      "exists": true
+    },
+    {
+      "file": "vendor_store-CZPy8fyt.js",
+      "exists": true
+    },
+    {
+      "file": "vendor_floating-BiAM3kDA.js",
+      "exists": true
+    },
+    {
+      "file": "vendor_radix-9yaAjwZu.js",
+      "exists": true
+    },
+    {
+      "file": "vendor_ui_utils-B3ENEMpp.js",
+      "exists": true
+    },
+    {
+      "file": "vendor_lucide-DdhB8CEC.js",
+      "exists": true
+    },
+    {
+      "file": "chunk_endpoint_grid-CynAW9Ef.js",
+      "exists": true
+    },
+    {
+      "file": "vendor_toast-DTv7_4-m.js",
+      "exists": true
+    },
+    {
+      "file": "vendor_tanstack-Db8a0Ku5.js",
+      "exists": true
+    },
+    {
+      "file": "vendor_router-Cbl6i-9A.js",
+      "exists": true
+    },
+    {
+      "file": "index-D3kWAKC1.css",
+      "exists": true
+    }
+  ]
+}

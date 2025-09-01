@@ -1,0 +1,101 @@
+name: ci-full-gate
+on:
+  push:
+    branches: [ main, master ]
+  pull_request:
+
+jobs:
+  health-preflight:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Setup Node.js 18
+        uses: actions/setup-node@v4
+        with:
+          node-version: 18
+          cache: npm
+
+      - name: Install deps
+        run: npm ci
+
+      - name: Start mock services (9876/9880/9980)
+        run: |
+          node tools/dev_servers/ml_server.cjs &
+          node tools/dev_servers/generator_server.cjs &
+          node tools/dev_servers/webhook_server.cjs &
+          npx -y wait-on -t 120000 http://127.0.0.1:9876/health http://127.0.0.1:9880/ http://127.0.0.1:9980/metrics
+
+      - name: Run health checks (block on failure)
+        run: npm run health:all
+
+  build-health-e2e:
+    needs: health-preflight
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    strategy:
+      matrix:
+        node: [18, 20]
+
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Setup Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: ${{ matrix.node }}
+          cache: npm
+
+      - name: Install deps
+        run: npm ci
+
+      - name: Install Playwright browsers
+        run: npx playwright install --with-deps
+
+      - name: Start mock services (9876/9880/9980)
+        run: |
+          node tools/dev_servers/ml_server.cjs &
+          node tools/dev_servers/generator_server.cjs &
+          node tools/dev_servers/webhook_server.cjs &
+          npx -y wait-on -t 120000 http://127.0.0.1:9876/health http://127.0.0.1:9880/ http://127.0.0.1:9980/metrics
+
+  # Health preflight is executed in a separate job (health-preflight)
+
+      - name: Build (prod) with React toolbar visible
+        env:
+          VITE_SHOW_TOOLBAR: '1'
+        run: npm run build
+
+      - name: Serve dist (prod preview) on 4175
+        run: |
+          npx -y http-server dist -p 4175 --silent &
+          npx -y wait-on -t 60000 http://127.0.0.1:4175
+
+      - name: Run Playwright smoke (toolbar + routes)
+        env:
+          BASE_URL: http://127.0.0.1:4175
+        run: npx playwright test tools/tests/toolbar.spec.ts tools/tests/routes.spec.ts --reporter=dot
+
+      - name: Upload health artifacts on failure
+        if: failure()
+        uses: actions/upload-artifact@v4
+        with:
+          name: health-artifacts
+          path: |
+            tools/health_artifacts/**
+          if-no-files-found: ignore
+
+      - name: Upload e2e artifacts (always)
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: e2e-${{ matrix.node }}-artifacts
+          path: |
+            playwright-report/**
+            test-results/**
+            tools/observe_artifacts/**
+            tools/health_artifacts/**
+          if-no-files-found: ignore

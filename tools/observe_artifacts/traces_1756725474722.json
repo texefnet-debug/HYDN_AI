@@ -1,0 +1,91 @@
+{
+  "target": "http://localhost:8080",
+  "startedAt": 1756725474722,
+  "runs": [
+    {
+      "route": "/",
+      "url": "http://localhost:8080/",
+      "status": "ok",
+      "durationMs": 563,
+      "metrics": {
+        "now": 1756725475438,
+        "title": "HYDN_AI Dashboard",
+        "hasRoot": true
+      }
+    },
+    {
+      "route": "/training-gym",
+      "url": "http://localhost:8080/training-gym",
+      "status": "ok",
+      "durationMs": 3031,
+      "metrics": {
+        "now": 1756725478471,
+        "title": "Error",
+        "hasRoot": false
+      }
+    },
+    {
+      "route": "/generators",
+      "url": "http://localhost:8080/generators",
+      "status": "ok",
+      "durationMs": 3009,
+      "metrics": {
+        "now": 1756725481482,
+        "title": "Error",
+        "hasRoot": false
+      }
+    },
+    {
+      "route": "/referrals",
+      "url": "http://localhost:8080/referrals",
+      "status": "ok",
+      "durationMs": 3017,
+      "metrics": {
+        "now": 1756725484502,
+        "title": "Error",
+        "hasRoot": false
+      }
+    }
+  ],
+  "console": [
+    {
+      "type": "info",
+      "text": "[HYDN] Mode: production (production)"
+    },
+    {
+      "type": "info",
+      "text": "[HYDN] Production/preview: serving built assets from /assets"
+    },
+    {
+      "type": "error",
+      "text": "Failed to load resource: the server responded with a status of 404 (Not Found)"
+    },
+    {
+      "type": "error",
+      "text": "Failed to load resource: the server responded with a status of 404 (Not Found)"
+    },
+    {
+      "type": "error",
+      "text": "Failed to load resource: the server responded with a status of 404 (Not Found)"
+    }
+  ],
+  "requestFailures": [
+    {
+      "url": "http://127.0.0.1:9980/results",
+      "error": "net::ERR_ABORTED"
+    },
+    {
+      "url": "http://127.0.0.1:9876/",
+      "error": "net::ERR_ABORTED"
+    },
+    {
+      "url": "http://127.0.0.1:9880/generated",
+      "error": "net::ERR_ABORTED"
+    },
+    {
+      "url": "https://fonts.gstatic.com/s/inter/v19/UcC73FwrK3iLTeHuS_nVMrMxCp50SjIa1ZL7.woff2",
+      "error": "net::ERR_ABORTED"
+    }
+  ],
+  "finishedAt": 1756725484541
+}

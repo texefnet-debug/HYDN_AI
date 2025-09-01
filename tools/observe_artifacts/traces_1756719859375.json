@@ -1,0 +1,143 @@
+{
+  "target": "http://localhost:8080",
+  "startedAt": 1756719859375,
+  "runs": [
+    {
+      "route": "/",
+      "url": "http://localhost:8080/",
+      "status": "ok",
+      "durationMs": 271,
+      "metrics": {
+        "now": 1756719859784,
+        "title": "HYDN_AI Dashboard",
+        "hasRoot": true
+      }
+    },
+    {
+      "route": "/training-gym",
+      "url": "http://localhost:8080/training-gym",
+      "status": "ok",
+      "durationMs": 55,
+      "metrics": {
+        "now": 1756719859844,
+        "title": "HYDN_AI Dashboard",
+        "hasRoot": true
+      }
+    },
+    {
+      "route": "/generators",
+      "url": "http://localhost:8080/generators",
+      "status": "ok",
+      "durationMs": 40,
+      "metrics": {
+        "now": 1756719859889,
+        "title": "HYDN_AI Dashboard",
+        "hasRoot": true
+      }
+    },
+    {
+      "route": "/referrals",
+      "url": "http://localhost:8080/referrals",
+      "status": "ok",
+      "durationMs": 30,
+      "metrics": {
+        "now": 1756719859924,
+        "title": "HYDN_AI Dashboard",
+        "hasRoot": true
+      }
+    }
+  ],
+  "console": [
+    {
+      "type": "info",
+      "text": "[HYDN] Mode: production (production)"
+    },
+    {
+      "type": "info",
+      "text": "[HYDN] Production/preview: serving built assets from /assets"
+    },
+    {
+      "type": "info",
+      "text": "[HYDN] Mode: production (production)"
+    },
+    {
+      "type": "info",
+      "text": "[HYDN] Production/preview: serving built assets from /assets"
+    },
+    {
+      "type": "warning",
+      "text": "404 (NotFound) route hit: /training-gym"
+    },
+    {
+      "type": "info",
+      "text": "[HYDN] Mode: production (production)"
+    },
+    {
+      "type": "info",
+      "text": "[HYDN] Production/preview: serving built assets from /assets"
+    },
+    {
+      "type": "info",
+      "text": "[HYDN] Mode: production (production)"
+    },
+    {
+      "type": "info",
+      "text": "[HYDN] Production/preview: serving built assets from /assets"
+    }
+  ],
+  "requestFailures": [
+    {
+      "url": "http://127.0.0.1:9876/",
+      "error": "net::ERR_ABORTED"
+    },
+    {
+      "url": "http://127.0.0.1:9880/generated",
+      "error": "net::ERR_ABORTED"
+    },
+    {
+      "url": "http://127.0.0.1:9980/results",
+      "error": "net::ERR_ABORTED"
+    },
+    {
+      "url": "http://127.0.0.1:9876/",
+      "error": "net::ERR_ABORTED"
+    },
+    {
+      "url": "https://fonts.gstatic.com/s/inter/v19/UcC73FwrK3iLTeHuS_nVMrMxCp50SjIa1ZL7.woff2",
+      "error": "net::ERR_ABORTED"
+    },
+    {
+      "url": "http://127.0.0.1:9876/",
+      "error": "net::ERR_ABORTED"
+    },
+    {
+      "url": "http://127.0.0.1:9880/generated",
+      "error": "net::ERR_ABORTED"
+    },
+    {
+      "url": "http://127.0.0.1:9980/results",
+      "error": "net::ERR_ABORTED"
+    },
+    {
+      "url": "https://fonts.gstatic.com/s/inter/v19/UcC73FwrK3iLTeHuS_nVMrMxCp50SjIa1ZL7.woff2",
+      "error": "net::ERR_ABORTED"
+    },
+    {
+      "url": "http://127.0.0.1:9876/",
+      "error": "net::ERR_ABORTED"
+    },
+    {
+      "url": "http://127.0.0.1:9980/results",
+      "error": "net::ERR_ABORTED"
+    },
+    {
+      "url": "http://127.0.0.1:9880/generated",
+      "error": "net::ERR_ABORTED"
+    },
+    {
+      "url": "https://fonts.gstatic.com/s/inter/v19/UcC73FwrK3iLTeHuS_nVMrMxCp50SjIa1ZL7.woff2",
+      "error": "net::ERR_ABORTED"
+    }
+  ],
+  "finishedAt": 1756719859968
+}

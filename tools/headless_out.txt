@@ -1,0 +1,31 @@
+RESP http://127.0.0.1:5174/assets/index-DUe2nviI.js 200 application/javascript; charset=utf-8  const __vite__mapDeps=(i,m=__vite__mapDeps,d=(m.f||(m.f=["assets/Index-DwbyfhtY.js","assets/vendor_react-COIeY3q3.js","assets/vendor_scheduler-DYLXRpC5.js","assets/vendor_misc-DVH94DXI.js","assets/chu
+RESP http://127.0.0.1:5174/assets/vendor_scheduler-DYLXRpC5.js 200 application/javascript; charset=utf-8  var H={exports:{}},J={};/**  * @license React  * scheduler.production.min.js  *  * Copyright (c) Facebook, Inc. and its affiliates.  *  * This source code is licensed under the MIT license found in th
+RESP http://127.0.0.1:5174/assets/vendor_store-CD9kBTSg.js 200 application/javascript; charset=utf-8  import{r as i}from"./vendor_react-COIeY3q3.js";var c={exports:{}},f={};/**  * @license React  * use-sync-external-store-shim.production.js  *  * Copyright (c) Meta Platforms, Inc. and affiliates.  *  
+RESP http://127.0.0.1:5174/assets/vendor_misc-DVH94DXI.js 200 application/javascript; charset=utf-8  import{r as L}from"./vendor_react-COIeY3q3.js";function ae(e){var o,r,t="";if(typeof e=="string"||typeof e=="number")t+=e;else if(typeof e=="object")if(Array.isArray(e)){var s=e.length;for(o=0;o<s;o++
+RESP http://127.0.0.1:5174/assets/vendor_floating-BMzJh8Vs.js 200 application/javascript; charset=utf-8  import{r as E,a as qt}from"./vendor_react-COIeY3q3.js";const Ut=["top","right","bottom","left"],U=Math.min,F=Math.max,st=Math.round,it=Math.floor,z=t=>({x:t,y:t}),Kt={left:"right",right:"left",bottom:
+RESP http://127.0.0.1:5174/assets/vendor_react-COIeY3q3.js 200 application/javascript; charset=utf-8  import{s as oc}from"./vendor_scheduler-DYLXRpC5.js";import{a as ic,_ as sc,u as ac,b as Pt,g as cc,d as fc,e as dc}from"./vendor_misc-DVH94DXI.js";function pc(e,t){for(var n=0;n<t.length;n++){const r=
+RESP http://127.0.0.1:5174/assets/vendor_ui_utils-Db_I9f8S.js 200 application/javascript; charset=utf-8  import{c as O}from"./vendor_misc-DVH94DXI.js";const m=e=>typeof e=="boolean"?`${e}`:e===0?"0":e,y=O,j=(e,l)=>n=>{var u;if((l==null?void 0:l.variants)==null)return y(e,n==null?void 0:n.class,n==null?vo
+RESP http://127.0.0.1:5174/assets/vendor_lucide-Cg5rptk_.js 200 application/javascript; charset=utf-8  import{r as d}from"./vendor_react-COIeY3q3.js";/**  * @license lucide-react v0.462.0 - ISC  *  * This source code is licensed under the ISC license.  * See the LICENSE file in the root directory of th
+RESP http://127.0.0.1:5174/assets/chunk_endpoint_grid-ChEdh5Zs.js 200 application/javascript; charset=utf-8  const __vite__mapDeps=(i,m=__vite__mapDeps,d=(m.f||(m.f=["assets/vendor_supabase--i94IFPk.js","assets/vendor_react-COIeY3q3.js","assets/vendor_scheduler-DYLXRpC5.js","assets/vendor_misc-DVH94DXI.js","
+RESP http://127.0.0.1:5174/assets/vendor_toast-bDJwjS9l.js 200 application/javascript; charset=utf-8  import{R as a,r as dt,v as Ut}from"./vendor_react-COIeY3q3.js";var Wt=e=>{switch(e){case"success":return qt;case"info":return Jt;case"warning":return Gt;case"error":return Qt;default:return null}},Kt=
+RESP http://127.0.0.1:5174/assets/vendor_tanstack-latyjgQw.js 200 application/javascript; charset=utf-8  var Qt=e=>{throw TypeError(e)};var bt=(e,t,s)=>t.has(e)||Qt("Cannot "+s);var r=(e,t,s)=>(bt(e,t,"read from private field"),s?s.call(e):t.get(e)),c=(e,t,s)=>t.has(e)?Qt("Cannot add the same private mem
+RESP http://127.0.0.1:5174/assets/vendor_radix-D1bp-dva.js 200 application/javascript; charset=utf-8  import{r as s,j as u,R as ve,a as He,v as is,b as xn,c as Rt}from"./vendor_react-COIeY3q3.js";import{h as It}from"./vendor_misc-DVH94DXI.js";import{s as cs}from"./vendor_store-CD9kBTSg.js";import{u as
+RESP http://127.0.0.1:5174/assets/vendor_router-D9ub4oSQ.js 200 application/javascript; charset=utf-8  import{r as c,b as Y}from"./vendor_react-COIeY3q3.js";/**  * @remix-run/router v1.23.0  *  * Copyright (c) Remix Software Inc.  *  * This source code is licensed under the MIT license found in the  * 
+RESP http://127.0.0.1:5174/assets/Index-DwbyfhtY.js 200 application/javascript; charset=utf-8  const __vite__mapDeps=(i,m=__vite__mapDeps,d=(m.f||(m.f=["assets/AgencyGenerator-CJO447eC.js","assets/vendor_react-COIeY3q3.js","assets/vendor_scheduler-DYLXRpC5.js","assets/vendor_misc-DVH94DXI.js","
+RESP http://127.0.0.1:5174/assets/AnimatedBackground-D6AfL0M6.js 200 application/javascript; charset=utf-8  import{r as s,j as e}from"./vendor_react-COIeY3q3.js";import"./vendor_scheduler-DYLXRpC5.js";import"./vendor_misc-DVH94DXI.js";const x=()=>{const[n,r]=s.useState({x:0,y:0}),[i,l]=s.useState([]);return
+RESP http://127.0.0.1:5174/assets/vendor_supabase--i94IFPk.js 200 application/javascript; charset=utf-8  import{g as xt,d as $}from"./vendor_react-COIeY3q3.js";import{_ as ce}from"./chunk_endpoint_grid-ChEdh5Zs.js";import"./vendor_scheduler-DYLXRpC5.js";import"./vendor_misc-DVH94DXI.js";import"./vendor_r
+{"tabs_role_tab":3,"tabs_class_tab":0,"nav_li":0}
+PAGE_HTML_SNIPPET_START
+<!DOCTYPE html><html lang="en" class="light"><head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>HYDN AI</title>
+    <meta name="description" content="Engage in real-time private or group chats while seamlessly integrating with your AI agency's endpoints for dynamic interactions.">
+    <link rel="icon" type="image/svg+xml" href="/placeholder.svg">
+
+    <meta property="og:title" content="HYDN AI">
+    <meta property="og:description" content="Engage in real-time private or group chats while seamlessly integrating with your AI agency's endpoints for dynamic interactions.">
+    <meta property="og:type" content="website">
+    <meta property="og:image" content="/og.jpg">
+
+    <meta name="twitter:card" content="summary_large_imag

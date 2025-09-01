@@ -1,0 +1,71 @@
+{
+  "target": "http://localhost:8080",
+  "startedAt": 1756727558090,
+  "runs": [
+    {
+      "route": "/",
+      "url": "http://localhost:8080/",
+      "status": "ok",
+      "durationMs": 521,
+      "metrics": {
+        "now": 1756727558762,
+        "title": "HYDN_AI Dashboard",
+        "hasRoot": true
+      }
+    },
+    {
+      "route": "/training-gym",
+      "url": "http://localhost:8080/training-gym",
+      "status": "ok",
+      "durationMs": 3011,
+      "metrics": {
+        "now": 1756727561775,
+        "title": "Error",
+        "hasRoot": false
+      }
+    },
+    {
+      "route": "/generators",
+      "url": "http://localhost:8080/generators",
+      "status": "ok",
+      "durationMs": 3013,
+      "metrics": {
+        "now": 1756727564791,
+        "title": "Error",
+        "hasRoot": false
+      }
+    },
+    {
+      "route": "/referrals",
+      "url": "http://localhost:8080/referrals",
+      "status": "ok",
+      "durationMs": 3008,
+      "metrics": {
+        "now": 1756727567803,
+        "title": "Error",
+        "hasRoot": false
+      }
+    }
+  ],
+  "requestFailures": [
+    {
+      "url": "https://fonts.gstatic.com/s/inter/v19/UcC73FwrK3iLTeHuS_nVMrMxCp50SjIa1ZL7.woff2",
+      "error": "net::ERR_ABORTED"
+    }
+  ],
+  "console": [
+    {
+      "type": "error",
+      "text": "Failed to load resource: the server responded with a status of 404 (Not Found)"
+    },
+    {
+      "type": "error",
+      "text": "Failed to load resource: the server responded with a status of 404 (Not Found)"
+    },
+    {
+      "type": "error",
+      "text": "Failed to load resource: the server responded with a status of 404 (Not Found)"
+    }
+  ],
+  "finishedAt": 1756727567841
+}

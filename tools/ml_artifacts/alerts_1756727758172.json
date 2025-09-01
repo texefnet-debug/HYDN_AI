@@ -1,0 +1,164 @@
+{
+  "alerts": [
+    {
+      "trace": "synthetic_cors_error_1756722000000.json",
+      "error": "CORS blocked: No 'Access-Control-Allow-Origin' header present",
+      "route": "http://127.0.0.1:9876/ml/analyze"
+    },
+    {
+      "trace": "synthetic_cors_error_1756722424000.json",
+      "error": "Access to fetch at \\\"http://127.0.0.1:9876/\\\" from origin \\\"http://localhost:8080\\\" has been blocked by CORS policy",
+      "route": "http://localhost:8080/generators"
+    },
+    {
+      "trace": "traces_1756715434369.json",
+      "error": "page.goto: net::ERR_CONNECTION_REFUSED at http://localhost:8080/\nCall log:\n\u001b[2m  - navigating to \"http://localhost:8080/\", waiting until \"domcontentloaded\"\u001b[22m\n",
+      "route": "http://localhost:8080/"
+    },
+    {
+      "trace": "traces_1756715434369.json",
+      "error": "page.goto: net::ERR_CONNECTION_REFUSED at http://localhost:8080/training-gym\nCall log:\n\u001b[2m  - navigating to \"http://localhost:8080/training-gym\", waiting until \"domcontentloaded\"\u001b[22m\n",
+      "route": "http://localhost:8080/training-gym"
+    },
+    {
+      "trace": "traces_1756715434369.json",
+      "error": "page.goto: net::ERR_CONNECTION_REFUSED at http://localhost:8080/generators\nCall log:\n\u001b[2m  - navigating to \"http://localhost:8080/generators\", waiting until \"domcontentloaded\"\u001b[22m\n",
+      "route": "http://localhost:8080/generators"
+    },
+    {
+      "trace": "traces_1756715434369.json",
+      "error": "page.goto: net::ERR_CONNECTION_REFUSED at http://localhost:8080/referrals\nCall log:\n\u001b[2m  - navigating to \"http://localhost:8080/referrals\", waiting until \"domcontentloaded\"\u001b[22m\n",
+      "route": "http://localhost:8080/referrals"
+    },
+    {
+      "trace": "traces_1756716512120.json",
+      "error": "page.goto: net::ERR_CONNECTION_REFUSED at http://localhost:8080/\nCall log:\n\u001b[2m  - navigating to \"http://localhost:8080/\", waiting until \"domcontentloaded\"\u001b[22m\n",
+      "route": "http://localhost:8080/"
+    },
+    {
+      "trace": "traces_1756716512120.json",
+      "error": "page.goto: net::ERR_CONNECTION_REFUSED at http://localhost:8080/training-gym\nCall log:\n\u001b[2m  - navigating to \"http://localhost:8080/training-gym\", waiting until \"domcontentloaded\"\u001b[22m\n",
+      "route": "http://localhost:8080/training-gym"
+    },
+    {
+      "trace": "traces_1756716512120.json",
+      "error": "page.goto: net::ERR_CONNECTION_REFUSED at http://localhost:8080/generators\nCall log:\n\u001b[2m  - navigating to \"http://localhost:8080/generators\", waiting until \"domcontentloaded\"\u001b[22m\n",
+      "route": "http://localhost:8080/generators"
+    },
+    {
+      "trace": "traces_1756716512120.json",
+      "error": "page.goto: net::ERR_CONNECTION_REFUSED at http://localhost:8080/referrals\nCall log:\n\u001b[2m  - navigating to \"http://localhost:8080/referrals\", waiting until \"domcontentloaded\"\u001b[22m\n",
+      "route": "http://localhost:8080/referrals"
+    },
+    {
+      "trace": "traces_1756716688263.json",
+      "error": "page.goto: net::ERR_CONNECTION_REFUSED at http://localhost:8080/\nCall log:\n\u001b[2m  - navigating to \"http://localhost:8080/\", waiting until \"domcontentloaded\"\u001b[22m\n",
+      "route": "http://localhost:8080/"
+    },
+    {
+      "trace": "traces_1756716688263.json",
+      "error": "page.goto: net::ERR_CONNECTION_REFUSED at http://localhost:8080/training-gym\nCall log:\n\u001b[2m  - navigating to \"http://localhost:8080/training-gym\", waiting until \"domcontentloaded\"\u001b[22m\n",
+      "route": "http://localhost:8080/training-gym"
+    },
+    {
+      "trace": "traces_1756716688263.json",
+      "error": "page.goto: net::ERR_CONNECTION_REFUSED at http://localhost:8080/generators\nCall log:\n\u001b[2m  - navigating to \"http://localhost:8080/generators\", waiting until \"domcontentloaded\"\u001b[22m\n",
+      "route": "http://localhost:8080/generators"
+    },
+    {
+      "trace": "traces_1756716688263.json",
+      "error": "page.goto: net::ERR_CONNECTION_REFUSED at http://localhost:8080/referrals\nCall log:\n\u001b[2m  - navigating to \"http://localhost:8080/referrals\", waiting until \"domcontentloaded\"\u001b[22m\n",
+      "route": "http://localhost:8080/referrals"
+    },
+    {
+      "trace": "traces_1756716846502.json",
+      "error": "page.goto: net::ERR_CONNECTION_REFUSED at http://localhost:8080/\nCall log:\n\u001b[2m  - navigating to \"http://localhost:8080/\", waiting until \"domcontentloaded\"\u001b[22m\n",
+      "route": "http://localhost:8080/"
+    },
+    {
+      "trace": "traces_1756716846502.json",
+      "error": "page.goto: net::ERR_CONNECTION_REFUSED at http://localhost:8080/training-gym\nCall log:\n\u001b[2m  - navigating to \"http://localhost:8080/training-gym\", waiting until \"domcontentloaded\"\u001b[22m\n",
+      "route": "http://localhost:8080/training-gym"
+    },
+    {
+      "trace": "traces_1756716846502.json",
+      "error": "page.goto: net::ERR_CONNECTION_REFUSED at http://localhost:8080/generators\nCall log:\n\u001b[2m  - navigating to \"http://localhost:8080/generators\", waiting until \"domcontentloaded\"\u001b[22m\n",
+      "route": "http://localhost:8080/generators"
+    },
+    {
+      "trace": "traces_1756716846502.json",
+      "error": "page.goto: net::ERR_CONNECTION_REFUSED at http://localhost:8080/referrals\nCall log:\n\u001b[2m  - navigating to \"http://localhost:8080/referrals\", waiting until \"domcontentloaded\"\u001b[22m\n",
+      "route": "http://localhost:8080/referrals"
+    },
+    {
+      "trace": "traces_1756716851893.json",
+      "error": "page.goto: net::ERR_CONNECTION_REFUSED at http://localhost:8080/\nCall log:\n\u001b[2m  - navigating to \"http://localhost:8080/\", waiting until \"domcontentloaded\"\u001b[22m\n",
+      "route": "http://localhost:8080/"
+    },
+    {
+      "trace": "traces_1756716851893.json",
+      "error": "page.goto: net::ERR_CONNECTION_REFUSED at http://localhost:8080/training-gym\nCall log:\n\u001b[2m  - navigating to \"http://localhost:8080/training-gym\", waiting until \"domcontentloaded\"\u001b[22m\n",
+      "route": "http://localhost:8080/training-gym"
+    },
+    {
+      "trace": "traces_1756716851893.json",
+      "error": "page.goto: net::ERR_CONNECTION_REFUSED at http://localhost:8080/generators\nCall log:\n\u001b[2m  - navigating to \"http://localhost:8080/generators\", waiting until \"domcontentloaded\"\u001b[22m\n",
+      "route": "http://localhost:8080/generators"
+    },
+    {
+      "trace": "traces_1756716851893.json",
+      "error": "page.goto: net::ERR_CONNECTION_REFUSED at http://localhost:8080/referrals\nCall log:\n\u001b[2m  - navigating to \"http://localhost:8080/referrals\", waiting until \"domcontentloaded\"\u001b[22m\n",
+      "route": "http://localhost:8080/referrals"
+    },
+    {
+      "trace": "traces_1756716857305.json",
+      "error": "page.goto: net::ERR_CONNECTION_REFUSED at http://localhost:8080/\nCall log:\n\u001b[2m  - navigating to \"http://localhost:8080/\", waiting until \"domcontentloaded\"\u001b[22m\n",
+      "route": "http://localhost:8080/"
+    },
+    {
+      "trace": "traces_1756716857305.json",
+      "error": "page.goto: net::ERR_CONNECTION_REFUSED at http://localhost:8080/training-gym\nCall log:\n\u001b[2m  - navigating to \"http://localhost:8080/training-gym\", waiting until \"domcontentloaded\"\u001b[22m\n",
+      "route": "http://localhost:8080/training-gym"
+    },
+    {
+      "trace": "traces_1756716857305.json",
+      "error": "page.goto: net::ERR_CONNECTION_REFUSED at http://localhost:8080/generators\nCall log:\n\u001b[2m  - navigating to \"http://localhost:8080/generators\", waiting until \"domcontentloaded\"\u001b[22m\n",
+      "route": "http://localhost:8080/generators"
+    },
+    {
+      "trace": "traces_1756716857305.json",
+      "error": "page.goto: net::ERR_CONNECTION_REFUSED at http://localhost:8080/referrals\nCall log:\n\u001b[2m  - navigating to \"http://localhost:8080/referrals\", waiting until \"domcontentloaded\"\u001b[22m\n",
+      "route": "http://localhost:8080/referrals"
+    },
+    {
+      "trace": "traces_1756716862694.json",
+      "error": "page.goto: net::ERR_CONNECTION_REFUSED at http://localhost:8080/\nCall log:\n\u001b[2m  - navigating to \"http://localhost:8080/\", waiting until \"domcontentloaded\"\u001b[22m\n",
+      "route": "http://localhost:8080/"
+    },
+    {
+      "trace": "traces_1756716862694.json",
+      "error": "page.goto: net::ERR_CONNECTION_REFUSED at http://localhost:8080/training-gym\nCall log:\n\u001b[2m  - navigating to \"http://localhost:8080/training-gym\", waiting until \"domcontentloaded\"\u001b[22m\n",
+      "route": "http://localhost:8080/training-gym"
+    },
+    {
+      "trace": "traces_1756716862694.json",
+      "error": "page.goto: net::ERR_CONNECTION_REFUSED at http://localhost:8080/generators\nCall log:\n\u001b[2m  - navigating to \"http://localhost:8080/generators\", waiting until \"domcontentloaded\"\u001b[22m\n",
+      "route": "http://localhost:8080/generators"
+    },
+    {
+      "trace": "traces_1756716862694.json",
+      "error": "page.goto: net::ERR_CONNECTION_REFUSED at http://localhost:8080/referrals\nCall log:\n\u001b[2m  - navigating to \"http://localhost:8080/referrals\", waiting until \"domcontentloaded\"\u001b[22m\n",
+      "route": "http://localhost:8080/referrals"
+    }
+  ],
+  "proposals": [
+    {
+      "reason": "CORS blocked: No 'Access-Control-Allow-Origin' header present",
+      "diff": "N:\\Downloads\\HYDN_AI\\tools\\god_patch_1756727758170__ml_server.cjs.diff"
+    },
+    {
+      "reason": "Access to fetch at \\\"http://127.0.0.1:9876/\\\" from origin \\\"http://localhost:8080\\\" has been blocked by CORS policy",
+      "diff": "N:\\Downloads\\HYDN_AI\\tools\\god_patch_1756727758172__ml_server.cjs.diff"
+    }
+  ]
+}

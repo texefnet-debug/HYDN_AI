@@ -1,0 +1,26 @@
+{
+  "generated": 1756716840622,
+  "dry": true,
+  "patches": [
+    {
+      "spa": {
+        "ok": false,
+        "reason": "no server.cjs"
+      }
+    },
+    {
+      "cors": [
+        {
+          "file": "N:\\Downloads\\HYDN_AI\\tools\\tools\\ml_server.cjs",
+          "ok": false,
+          "reason": "missing"
+        },
+        {
+          "file": "N:\\Downloads\\HYDN_AI\\tools\\tools\\generator_server.cjs",
+          "ok": false,
+          "reason": "missing"
+        }
+      ]
+    }
+  ]
+}

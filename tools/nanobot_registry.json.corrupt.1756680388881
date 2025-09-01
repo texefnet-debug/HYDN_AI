@@ -1,0 +1,13 @@
+[]  {
+    "id": 1756680386248,
+    "name": "nanobot-scale-2-scale-1-scale-2-restarted-restarted-restarted-restarted-restarted-scale-2-restarted-scale-2-restarted",
+    "pid": 6824,
+    "createdAt": 1756680388851,
+    "config": {
+      "id": 1756680386248,
+      "name": "nanobot-scale-2-scale-1-scale-2-restarted-restarted-restarted-restarted-restarted-scale-2-restarted-scale-2-restarted",
+      "spawnChildren": 0,
+      "extraConfig": {}
+    }
+  }
+]

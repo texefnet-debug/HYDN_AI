@@ -1,0 +1,139 @@
+[
+  {
+    "taskId": 1756628352156,
+    "success": false,
+    "error": "SyntaxError: Unexpected token '<', \"<!DOCTYPE \"... is not valid JSON",
+    "processedAt": 1756628377278
+  },
+  {
+    "taskId": 1756629238547,
+    "success": false,
+    "error": "non-json-response",
+    "log": "N:\\Downloads\\HYDN_AI\\tools\\failed_response_1756629238547.log",
+    "processedAt": 1756629272385
+  },
+  {
+    "taskId": 1756667203676,
+    "success": false,
+    "error": "AggregateError",
+    "processedAt": 1756667207770
+  },
+  {
+    "taskId": 1756667267655,
+    "success": false,
+    "error": "AggregateError",
+    "stack": "AggregateError [ECONNREFUSED]: \n    at internalConnectMultiple (node:net:1139:18)\n    at afterConnectMultiple (node:net:1714:7)",
+    "processedAt": 1756667271935
+  },
+  {
+    "taskId": 1756667636525,
+    "success": false,
+    "error": "AggregateError",
+    "stack": "AggregateError [ECONNREFUSED]: \n    at internalConnectMultiple (node:net:1139:18)\n    at afterConnectMultiple (node:net:1714:7)",
+    "processedAt": 1756667664716
+  },
+  {
+    "taskId": 1756667697609,
+    "success": false,
+    "error": "Error: server-unreachable",
+    "stack": "Error: server-unreachable\n    at processOne (n:\\Downloads\\HYDN_AI\\tools\\auto_worker.cjs:66:25)\n    at async n:\\Downloads\\HYDN_AI\\tools\\auto_worker.cjs:128:16",
+    "processedAt": 1756667703015
+  },
+  {
+    "taskId": 1756668047107,
+    "success": false,
+    "error": "Error: server-unreachable",
+    "stack": "Error: server-unreachable\n    at processOne (n:\\Downloads\\HYDN_AI\\tools\\auto_worker.cjs:71:25)\n    at async n:\\Downloads\\HYDN_AI\\tools\\auto_worker.cjs:135:16",
+    "processedAt": 1756668129976
+  },
+  {
+    "taskId": 1756668047107,
+    "success": false,
+    "error": "Error: server-unreachable",
+    "stack": "Error: server-unreachable\n    at processOne (n:\\Downloads\\HYDN_AI\\tools\\auto_worker.cjs:71:25)\n    at async n:\\Downloads\\HYDN_AI\\tools\\auto_worker.cjs:135:16",
+    "processedAt": 1756668157127
+  },
+  {
+    "taskId": 9999999999999,
+    "success": false,
+    "error": "manual-test",
+    "response": {
+      "request": {
+        "template": "sample_campaign.js",
+        "name": "requeue_test_manual",
+        "owner": "dev"
+      }
+    },
+    "processedAt": 1756669000000
+  },
+  {
+    "taskId": 1756668047107,
+    "success": false,
+    "error": "non-json-response",
+    "log": "N:\\Downloads\\HYDN_AI\\tools\\failed_response_1756668047107.log",
+    "processedAt": 1756702076708
+  },
+  {
+    "taskId": 1756673457010,
+    "success": false,
+    "error": "non-json-response",
+    "log": "N:\\Downloads\\HYDN_AI\\tools\\failed_response_1756673457010.log",
+    "processedAt": 1756702077722
+  },
+  {
+    "taskId": 1756673457010,
+    "success": false,
+    "error": "non-json-response",
+    "log": "N:\\Downloads\\HYDN_AI\\tools\\failed_response_1756673457010.log",
+    "processedAt": 1756702078737
+  },
+  {
+    "taskId": 1756668047107,
+    "success": false,
+    "error": "non-json-response",
+    "log": "N:\\Downloads\\HYDN_AI\\tools\\failed_response_1756668047107.log",
+    "processedAt": 1756702084756
+  },
+  {
+    "taskId": 1756673457010,
+    "success": false,
+    "error": "non-json-response",
+    "log": "N:\\Downloads\\HYDN_AI\\tools\\failed_response_1756673457010.log",
+    "processedAt": 1756702085766
+  },
+  {
+    "taskId": 1756668047107,
+    "success": false,
+    "error": "non-json-response",
+    "log": "N:\\Downloads\\HYDN_AI\\tools\\failed_response_1756668047107.log",
+    "processedAt": 1756702091793
+  },
+  {
+    "taskId": 1756673457010,
+    "success": false,
+    "error": "non-json-response",
+    "log": "N:\\Downloads\\HYDN_AI\\tools\\failed_response_1756673457010.log",
+    "processedAt": 1756702092809
+  },
+  {
+    "taskId": 1756673457010,
+    "success": false,
+    "error": "non-json-response",
+    "log": "N:\\Downloads\\HYDN_AI\\tools\\failed_response_1756673457010.log",
+    "processedAt": 1756702103842
+  },
+  {
+    "taskId": 1756668047107,
+    "success": false,
+    "error": "non-json-response",
+    "log": "N:\\Downloads\\HYDN_AI\\tools\\failed_response_1756668047107.log",
+    "processedAt": 1756702109869
+  },
+  {
+    "taskId": 1756673457010,
+    "success": false,
+    "error": "non-json-response",
+    "log": "N:\\Downloads\\HYDN_AI\\tools\\failed_response_1756673457010.log",
+    "processedAt": 1756702125908
+  }
+]

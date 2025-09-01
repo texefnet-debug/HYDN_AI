@@ -1,0 +1,9 @@
+{
+  "core": ["Core DNA"],
+  "trees": {
+    "GodOfCode": ["Python", "JS/TS", "Rust", "SQL", "Meta-Lang", "Infinite Code"],
+    "Cash": ["Referrals", "Affiliates", "Funnels", "ClickBank", "Auto Campaigns"],
+    "ML": ["Scraping", "Filtering", "Summarization", "Golden Library"],
+    "MetaEngineer": ["Thread Balancing", "Load Distribution", "Meta Physics", "Digital Law"]
+  }
+}

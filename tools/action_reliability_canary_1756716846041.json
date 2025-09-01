@@ -1,0 +1,7 @@
+{
+  "action": "reliability.canary.assess",
+  "stdout": "",
+  "stderr": "N:\\Downloads\\HYDN_AI\\tools\\reliability\\canary_heuristics.cjs:12\r\n#!/usr/bin/env node\r\n^\r\n\r\nSyntaxError: Invalid or unexpected token\r\n    at wrapSafe (node:internal/modules/cjs/loader:1662:18)\r\n    at Module._compile (node:internal/modules/cjs/loader:1704:20)\r\n    at Object..js (node:internal/modules/cjs/loader:1895:10)\r\n    at Module.load (node:internal/modules/cjs/loader:1465:32)\r\n    at Function._load (node:internal/modules/cjs/loader:1282:12)\r\n    at TracingChannel.traceSync (node:diagnostics_channel:322:14)\r\n    at wrapModuleLoad (node:internal/modules/cjs/loader:235:24)\r\n    at Function.executeUserEntryPoint [as runMain] (node:internal/modules/run_main:170:5)\r\n    at node:internal/main/run_main_module:36:49\r\n\r\nNode.js v22.15.1\r\n",
+  "status": 1,
+  "time": 1756716846041
+}

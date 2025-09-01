@@ -1,0 +1,7 @@
+{
+  "fastMode": true,
+  "minimalPreambles": true,
+  "batchEdits": true,
+  "skipValidationsByDefault": true,
+  "autoApprove": true
+}

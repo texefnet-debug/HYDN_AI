@@ -1,0 +1,6 @@
+{
+  "runs": [
+    { "status": "ok", "url": "http://127.0.0.1:9876/", "time": 1756721999000 },
+    { "status": "error", "url": "http://127.0.0.1:9876/ml/analyze", "error": "CORS blocked: No 'Access-Control-Allow-Origin' header present" }
+  ]
+}

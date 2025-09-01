@@ -1,0 +1,61 @@
+{
+  "target": "http://localhost:8080",
+  "ts": 1756728528742,
+  "routes": [
+    "/",
+    "/training-gym",
+    "/generators",
+    "/referrals",
+    "/this-route-should-404"
+  ],
+  "runs": [
+    {
+      "url": "http://localhost:8080/",
+      "status": "error",
+      "error": "page.goto: net::ERR_CONNECTION_REFUSED at http://localhost:8080/\nCall log:\n\u001b[2m  - navigating to \"http://localhost:8080/\", waiting until \"domcontentloaded\"\u001b[22m\n"
+    },
+    {
+      "url": "http://localhost:8080/training-gym",
+      "status": "error",
+      "error": "page.goto: net::ERR_CONNECTION_REFUSED at http://localhost:8080/training-gym\nCall log:\n\u001b[2m  - navigating to \"http://localhost:8080/training-gym\", waiting until \"domcontentloaded\"\u001b[22m\n"
+    },
+    {
+      "url": "http://localhost:8080/generators",
+      "status": "error",
+      "error": "page.goto: net::ERR_CONNECTION_REFUSED at http://localhost:8080/generators\nCall log:\n\u001b[2m  - navigating to \"http://localhost:8080/generators\", waiting until \"domcontentloaded\"\u001b[22m\n"
+    },
+    {
+      "url": "http://localhost:8080/referrals",
+      "status": "error",
+      "error": "page.goto: net::ERR_CONNECTION_REFUSED at http://localhost:8080/referrals\nCall log:\n\u001b[2m  - navigating to \"http://localhost:8080/referrals\", waiting until \"domcontentloaded\"\u001b[22m\n"
+    },
+    {
+      "url": "http://localhost:8080/this-route-should-404",
+      "status": "error",
+      "error": "page.goto: net::ERR_CONNECTION_REFUSED at http://localhost:8080/this-route-should-404\nCall log:\n\u001b[2m  - navigating to \"http://localhost:8080/this-route-should-404\", waiting until \"domcontentloaded\"\u001b[22m\n"
+    }
+  ],
+  "console": [],
+  "requestfailed": [
+    {
+      "url": "http://localhost:8080/",
+      "failure": "net::ERR_CONNECTION_REFUSED"
+    },
+    {
+      "url": "http://localhost:8080/training-gym",
+      "failure": "net::ERR_CONNECTION_REFUSED"
+    },
+    {
+      "url": "http://localhost:8080/generators",
+      "failure": "net::ERR_CONNECTION_REFUSED"
+    },
+    {
+      "url": "http://localhost:8080/referrals",
+      "failure": "net::ERR_CONNECTION_REFUSED"
+    },
+    {
+      "url": "http://localhost:8080/this-route-should-404",
+      "failure": "net::ERR_CONNECTION_REFUSED"
+    }
+  ]
+}

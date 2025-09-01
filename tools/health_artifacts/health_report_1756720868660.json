@@ -1,0 +1,29 @@
+{
+  "generated": 1756720868583,
+  "checks": [
+    {
+      "url": "http://localhost:8080/_static_dist_health",
+      "ok": true,
+      "status": 200
+    },
+    {
+      "url": "http://127.0.0.1:9876/",
+      "ok": true,
+      "status": 200
+    },
+    {
+      "url": "http://127.0.0.1:9880/",
+      "ok": true,
+      "status": 200
+    }
+  ],
+  "assetCompare": [
+    "local.path N:\\Downloads\\HYDN_AI\\dist\\assets\\vendor_misc-D1iri7jJ.js",
+    "local.size 24551",
+    "local.sha256 68ce7fd38e7700a65a282da056db5ecf3db50704c3ae0313b4ba033acf44cbf6 (len 64)",
+    "remote.url http://localhost:8080/assets/vendor_misc-D1iri7jJ.js",
+    "remote.size 24551",
+    "remote.sha256 68ce7fd38e7700a65a282da056db5ecf3db50704c3ae0313b4ba033acf44cbf6 (len 64)",
+    "match true"
+  ]
+}

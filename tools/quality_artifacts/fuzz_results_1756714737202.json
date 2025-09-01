@@ -1,0 +1,35 @@
+{
+  "generated": 1756714737202,
+  "runs": [
+    {
+      "page": "GeneratorsPage.tsx",
+      "route": "/GeneratorsPage",
+      "error": "page.goto: net::ERR_CONNECTION_REFUSED at http://localhost:8080/GeneratorsPage\nCall log:\n\u001b[2m  - navigating to \"http://localhost:8080/GeneratorsPage\", waiting until \"domcontentloaded\"\u001b[22m\n"
+    },
+    {
+      "page": "Index.tsx",
+      "route": "/Index",
+      "error": "page.goto: net::ERR_CONNECTION_REFUSED at http://localhost:8080/Index\nCall log:\n\u001b[2m  - navigating to \"http://localhost:8080/Index\", waiting until \"domcontentloaded\"\u001b[22m\n"
+    },
+    {
+      "page": "NotFound.tsx",
+      "route": "/NotFound",
+      "error": "page.goto: net::ERR_CONNECTION_REFUSED at http://localhost:8080/NotFound\nCall log:\n\u001b[2m  - navigating to \"http://localhost:8080/NotFound\", waiting until \"domcontentloaded\"\u001b[22m\n"
+    },
+    {
+      "page": "referrals.tsx",
+      "route": "/referrals",
+      "error": "page.goto: net::ERR_CONNECTION_REFUSED at http://localhost:8080/referrals\nCall log:\n\u001b[2m  - navigating to \"http://localhost:8080/referrals\", waiting until \"domcontentloaded\"\u001b[22m\n"
+    },
+    {
+      "page": "TasksAdmin.tsx",
+      "route": "/TasksAdmin",
+      "error": "page.goto: net::ERR_CONNECTION_REFUSED at http://localhost:8080/TasksAdmin\nCall log:\n\u001b[2m  - navigating to \"http://localhost:8080/TasksAdmin\", waiting until \"domcontentloaded\"\u001b[22m\n"
+    },
+    {
+      "page": "TrainingGymPage.tsx",
+      "route": "/TrainingGymPage",
+      "error": "page.goto: net::ERR_CONNECTION_REFUSED at http://localhost:8080/TrainingGymPage\nCall log:\n\u001b[2m  - navigating to \"http://localhost:8080/TrainingGymPage\", waiting until \"domcontentloaded\"\u001b[22m\n"
+    }
+  ]
+}

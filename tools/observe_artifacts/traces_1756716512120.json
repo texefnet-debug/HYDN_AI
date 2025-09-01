@@ -1,0 +1,53 @@
+{
+  "target": "http://localhost:8080",
+  "startedAt": 1756716512120,
+  "runs": [
+    {
+      "route": "/",
+      "url": "http://localhost:8080/",
+      "status": "error",
+      "durationMs": 2349,
+      "error": "page.goto: net::ERR_CONNECTION_REFUSED at http://localhost:8080/\nCall log:\n\u001b[2m  - navigating to \"http://localhost:8080/\", waiting until \"domcontentloaded\"\u001b[22m\n"
+    },
+    {
+      "route": "/training-gym",
+      "url": "http://localhost:8080/training-gym",
+      "status": "error",
+      "durationMs": 264,
+      "error": "page.goto: net::ERR_CONNECTION_REFUSED at http://localhost:8080/training-gym\nCall log:\n\u001b[2m  - navigating to \"http://localhost:8080/training-gym\", waiting until \"domcontentloaded\"\u001b[22m\n"
+    },
+    {
+      "route": "/generators",
+      "url": "http://localhost:8080/generators",
+      "status": "error",
+      "durationMs": 2086,
+      "error": "page.goto: net::ERR_CONNECTION_REFUSED at http://localhost:8080/generators\nCall log:\n\u001b[2m  - navigating to \"http://localhost:8080/generators\", waiting until \"domcontentloaded\"\u001b[22m\n"
+    },
+    {
+      "route": "/referrals",
+      "url": "http://localhost:8080/referrals",
+      "status": "error",
+      "durationMs": 250,
+      "error": "page.goto: net::ERR_CONNECTION_REFUSED at http://localhost:8080/referrals\nCall log:\n\u001b[2m  - navigating to \"http://localhost:8080/referrals\", waiting until \"domcontentloaded\"\u001b[22m\n"
+    }
+  ],
+  "requestFailures": [
+    {
+      "url": "http://localhost:8080/",
+      "error": "net::ERR_CONNECTION_REFUSED"
+    },
+    {
+      "url": "http://localhost:8080/training-gym",
+      "error": "net::ERR_CONNECTION_REFUSED"
+    },
+    {
+      "url": "http://localhost:8080/generators",
+      "error": "net::ERR_CONNECTION_REFUSED"
+    },
+    {
+      "url": "http://localhost:8080/referrals",
+      "error": "net::ERR_CONNECTION_REFUSED"
+    }
+  ],
+  "finishedAt": 1756716517235
+}

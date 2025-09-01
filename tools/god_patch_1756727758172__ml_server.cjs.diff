@@ -1,0 +1,2 @@
+// add permissive cors for dev
+app.use((req,res,next)=>{ const o=req.headers.origin||req.headers.host; if (o && (o.includes('localhost')||o.includes('127.0.0.1'))) res.setHeader('Access-Control-Allow-Origin', o); res.setHeader('Access-Control-Allow-Methods','GET,POST,OPTIONS'); res.setHeader('Access-Control-Allow-Headers','Content-Type, Authorization'); if (req.method==='OPTIONS') return res.sendStatus(204); next(); });

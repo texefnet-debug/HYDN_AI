@@ -1,0 +1,30 @@
+{
+  "target": "http://localhost:8080",
+  "startedAt": 1756720827738,
+  "scenarios": [
+    {
+      "name": "baseline",
+      "status": 0,
+      "stdout": "[trace_synthesizer] wrote N:\\Downloads\\HYDN_AI\\tools\\observe_artifacts\\traces_1756720828048.json\n",
+      "stderr": ""
+    },
+    {
+      "name": "cors_off",
+      "status": 0,
+      "stdout": "[trace_synthesizer] wrote N:\\Downloads\\HYDN_AI\\tools\\observe_artifacts\\traces_1756720838226.json\n",
+      "stderr": ""
+    },
+    {
+      "name": "allow_all",
+      "status": 0,
+      "stdout": "[trace_synthesizer] wrote N:\\Downloads\\HYDN_AI\\tools\\observe_artifacts\\traces_1756720848373.json\n",
+      "stderr": ""
+    },
+    {
+      "name": "slow_network",
+      "status": 0,
+      "stdout": "[trace_synthesizer] wrote N:\\Downloads\\HYDN_AI\\tools\\observe_artifacts\\traces_1756720858539.json\n",
+      "stderr": ""
+    }
+  ]
+}

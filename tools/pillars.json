@@ -1,0 +1,39 @@
+{
+  "name": "project-pillars",
+  "updatedAt": 0,
+  "pillars": {
+    "troubleshooting": [
+      "collect logs",
+      "isolate failing component",
+      "reproduce locally",
+      "apply minimal fix",
+      "verify and iterate"
+    ],
+    "optimization": [
+      "profile hotspots",
+      "reduce allocations",
+      "parallelize workloads",
+      "cache results",
+      "measure before/after"
+    ],
+    "healing": [
+      "restart unhealthy process",
+      "rollback recent changes",
+      "flush caches",
+      "reconcile state from source-of-truth"
+    ],
+    "scaling": [
+      "shard workload",
+      "queue backlog",
+      "apply rate-limits",
+      "autoscale workers",
+      "offload heavy tasks"
+    ],
+    "knowledge": [
+      "use runbooks",
+      "apply known-good configs",
+      "consult golden logs",
+      "escalate with context"
+    ]
+  }
+}

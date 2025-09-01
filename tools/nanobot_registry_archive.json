@@ -1,0 +1,58 @@
+[
+  {
+    "corruptedAt": 1756680116731,
+    "path": "N:\\Downloads\\HYDN_AI\\tools\\nanobot_registry.json.corrupt.1756680116682",
+    "error": "SyntaxError: Unexpected non-whitespace character after JSON at position 4 (line 1 column 5)"
+  },
+  {
+    "corruptedAt": 1756680116738,
+    "path": "N:\\Downloads\\HYDN_AI\\tools\\nanobot_registry.json.corrupt.1756680116686",
+    "error": "SyntaxError: Unexpected non-whitespace character after JSON at position 4 (line 1 column 5)"
+  },
+  {
+    "corruptedAt": 1756680116744,
+    "path": "N:\\Downloads\\HYDN_AI\\tools\\nanobot_registry.json.corrupt.1756680116686",
+    "error": "SyntaxError: Unexpected non-whitespace character after JSON at position 4 (line 1 column 5)"
+  },
+  {
+    "corruptedAt": 1756680116784,
+    "path": "N:\\Downloads\\HYDN_AI\\tools\\nanobot_registry.json.corrupt.1756680116730",
+    "error": "SyntaxError: Unexpected non-whitespace character after JSON at position 4 (line 1 column 5)"
+  },
+  {
+    "corruptedAt": 1756680116933,
+    "path": "N:\\Downloads\\HYDN_AI\\tools\\nanobot_registry.json.corrupt.1756680116601",
+    "error": "SyntaxError: Unexpected non-whitespace character after JSON at position 422 (line 14 column 2)"
+  },
+  {
+    "corruptedAt": 1756680118888,
+    "path": "N:\\Downloads\\HYDN_AI\\tools\\nanobot_registry.json.corrupt.1756680118884",
+    "error": "SyntaxError: Unexpected non-whitespace character after JSON at position 952 (line 26 column 4)"
+  },
+  {
+    "corruptedAt": 1756680119459,
+    "path": "N:\\Downloads\\HYDN_AI\\tools\\nanobot_registry.json.corrupt.1756680119034",
+    "error": "SyntaxError: Unexpected non-whitespace character after JSON at position 952 (line 26 column 4)"
+  },
+  {
+    "corruptedAt": 1756680119551,
+    "path": "N:\\Downloads\\HYDN_AI\\tools\\nanobot_registry.json.corrupt.1756680119434",
+    "error": "SyntaxError: Unexpected non-whitespace character after JSON at position 1392 (line 38 column 4)"
+  },
+  {
+    "corruptedAt": 1756680119558,
+    "path": "N:\\Downloads\\HYDN_AI\\tools\\nanobot_registry.json.corrupt.1756680119433",
+    "error": "SyntaxError: Unexpected non-whitespace character after JSON at position 952 (line 26 column 4)"
+  },
+  {
+    "corruptedAt": 1756680126835,
+    "path": "N:\\Downloads\\HYDN_AI\\tools\\nanobot_registry.json.corrupt.1756680126715",
+    "error": "SyntaxError: Unexpected non-whitespace character after JSON at position 4709 (line 134 column 2)"
+  },
+  {
+    "corruptedAt": 1756680127582,
+    "path": "N:\\Downloads\\HYDN_AI\\tools\\nanobot_registry.json.corrupt.1756680126826",
+    "error": "SyntaxError: Unexpected non-whitespace character after JSON at position 4709 (line 134 column 2)"
+  }
+]  }
+]

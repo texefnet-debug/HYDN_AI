@@ -1,0 +1,27 @@
+threads:
+  read: 12
+  write: 1
+  uiSmoke: 4
+  chaos: 3
+  reliability: 4
+  quality: 3
+  knowledge: 2
+
+ports:
+  web: 8080
+  ml: 9876
+  generator: 9880
+  webhook: 9881
+
+flags:
+  allowExternal: false
+ui:
+  preview: http://localhost:8080
+  dev: http://localhost:4173
+services:
+  ml: 9876
+  generator: 9880
+  webhook: 9980
+flags:
+  allowExternal: false
+  chaosMode: false

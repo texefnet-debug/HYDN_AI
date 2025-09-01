@@ -1,0 +1,21 @@
+{
+  "generated": 1756717030336,
+  "checks": [
+    {
+      "url": "http://localhost:8080/_static_dist_health",
+      "ok": false,
+      "error": ""
+    },
+    {
+      "url": "http://127.0.0.1:9876/",
+      "ok": true,
+      "status": 200
+    },
+    {
+      "url": "http://127.0.0.1:9880/",
+      "ok": true,
+      "status": 200
+    }
+  ],
+  "assetCompareError": "Command failed: node \"N:\\Downloads\\HYDN_AI\\tools\\compare_vendor_served.cjs\"\nerror \n"
+}
